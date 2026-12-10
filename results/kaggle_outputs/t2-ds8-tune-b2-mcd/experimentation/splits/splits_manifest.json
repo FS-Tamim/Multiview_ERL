@@ -1,0 +1,467 @@
+{
+  "generated_at_utc": "2026-12-09T18:44:56.274446+00:00",
+  "git_commit": "unknown",
+  "split_seeds": [
+    42,
+    123,
+    999
+  ],
+  "ratios": {
+    "train": 0.6,
+    "val_tune": 0.1,
+    "val_cal": 0.1,
+    "test": 0.2
+  },
+  "summary": {
+    "requested": 3,
+    "generated": 3,
+    "missing": 0,
+    "failed": 0
+  },
+  "datasets": [
+    {
+      "ds_id": "DS1",
+      "status": "GENERATED",
+      "split_file": "DS1_splits.npz",
+      "split_sha256": "d094beea749696cc01f323e103b679002df31b757bca96a2d48efdf9eaaa33ef",
+      "source_sha256": "8a9ad81f11c05fd7f07f1369bcbbaefc3d391bad10d3aa32366bd47d608eb05d",
+      "n_samples": 2000,
+      "n_classes": 10,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 1200,
+            "val_tune": 200,
+            "val_cal": 200,
+            "test": 400
+          },
+          "min_class_count": {
+            "train": 120,
+            "val_tune": 20,
+            "val_cal": 20,
+            "test": 40
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 1200,
+            "val_tune": 200,
+            "val_cal": 200,
+            "test": 400
+          },
+          "min_class_count": {
+            "train": 120,
+            "val_tune": 20,
+            "val_cal": 20,
+            "test": 40
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 1200,
+            "val_tune": 200,
+            "val_cal": 200,
+            "test": 400
+          },
+          "min_class_count": {
+            "train": 120,
+            "val_tune": 20,
+            "val_cal": 20,
+            "test": 40
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "ds_id": "DS4",
+      "status": "GENERATED",
+      "split_file": "DS4_splits.npz",
+      "split_sha256": "684a181544623541ffc5067a211bc4d035ec3e3fe07fc56c47746e3afd3fa18e",
+      "source_sha256": "6441fc42e84a83729e5a6436f4c1544dcc3fe115558458495b165677a732b67f",
+      "n_samples": 2100,
+      "n_classes": 21,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 1260,
+            "val_tune": 210,
+            "val_cal": 210,
+            "test": 420
+          },
+          "min_class_count": {
+            "train": 60,
+            "val_tune": 10,
+            "val_cal": 10,
+            "test": 20
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 1260,
+            "val_tune": 210,
+            "val_cal": 210,
+            "test": 420
+          },
+          "min_class_count": {
+            "train": 60,
+            "val_tune": 10,
+            "val_cal": 10,
+            "test": 20
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 1260,
+            "val_tune": 210,
+            "val_cal": 210,
+            "test": 420
+          },
+          "min_class_count": {
+            "train": 60,
+            "val_tune": 10,
+            "val_cal": 10,
+            "test": 20
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "ds_id": "DS6",
+      "status": "GENERATED",
+      "split_file": "DS6_splits.npz",
+      "split_sha256": "51c865bd0f79a21aee00cda2be509fa2d0b72ff9131a7c0abfa2d299692bdf35",
+      "source_sha256": "2fa9f3f4d75070470de6aeb8e91b51e825a5f3e4135c6baf943f73054ad60174",
+      "n_samples": 600,
+      "n_classes": 10,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "min_class_count": {
+            "train": 36,
+            "val_tune": 6,
+            "val_cal": 6,
+            "test": 12
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "min_class_count": {
+            "train": 36,
+            "val_tune": 6,
+            "val_cal": 6,
+            "test": 12
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "min_class_count": {
+            "train": 36,
+            "val_tune": 6,
+            "val_cal": 6,
+            "test": 12
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "ds_id": "DS7",
+      "status": "GENERATED",
+      "split_file": "DS7_splits.npz",
+      "split_sha256": "3548abc9859e14b6d945ced0e95b9b61a4198a585fda643f97432f0e43dc8e64",
+      "source_sha256": "4023893204e48fdc6b9574c21ac71f60d1609611ca66898496efe4db2a4a7961",
+      "n_samples": 10158,
+      "n_classes": 50,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 6094,
+            "val_tune": 1016,
+            "val_cal": 1016,
+            "test": 2032
+          },
+          "min_class_count": {
+            "train": 16,
+            "val_tune": 3,
+            "val_cal": 2,
+            "test": 6
+          },
+          "max_class_prop_deviation": {
+            "train": 9.941383637703839e-05,
+            "val_tune": 0.0007912385877931818,
+            "val_cal": 0.0007920137419325825,
+            "test": 0.00039484413975719116
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 6094,
+            "val_tune": 1016,
+            "val_cal": 1016,
+            "test": 2032
+          },
+          "min_class_count": {
+            "train": 16,
+            "val_tune": 3,
+            "val_cal": 3,
+            "test": 5
+          },
+          "max_class_prop_deviation": {
+            "train": 9.941383637703839e-05,
+            "val_tune": 0.0008869701240091597,
+            "val_cal": 0.0007920137419325825,
+            "test": 0.00039513482255946596
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 6094,
+            "val_tune": 1016,
+            "val_cal": 1016,
+            "test": 2032
+          },
+          "min_class_count": {
+            "train": 16,
+            "val_tune": 3,
+            "val_cal": 3,
+            "test": 5
+          },
+          "max_class_prop_deviation": {
+            "train": 9.941383637703839e-05,
+            "val_tune": 0.0008869701240091597,
+            "val_cal": 0.0006943443203681031,
+            "test": 0.000303957316912469
+          }
+        }
+      ]
+    },
+    {
+      "ds_id": "DS8",
+      "status": "GENERATED",
+      "split_file": "DS8_splits.npz",
+      "split_sha256": "5ddfe9bce3d738d48920210f9aba11fa369cff3fce1d062181982ec4a3d389b3",
+      "source_sha256": "80c1dace0985a79320abb1cb0003dc21c67282ec1210ae64183b5a1fdf96fce5",
+      "n_samples": 30000,
+      "n_classes": 31,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 18000,
+            "val_tune": 3000,
+            "val_cal": 3000,
+            "test": 6000
+          },
+          "min_class_count": {
+            "train": 65,
+            "val_tune": 11,
+            "val_cal": 11,
+            "test": 21
+          },
+          "max_class_prop_deviation": {
+            "train": 3.333333333332966e-05,
+            "val_tune": 0.00026666666666666505,
+            "val_cal": 0.000266666666666672,
+            "test": 0.0001333333333333464
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 18000,
+            "val_tune": 3000,
+            "val_cal": 3000,
+            "test": 6000
+          },
+          "min_class_count": {
+            "train": 65,
+            "val_tune": 10,
+            "val_cal": 11,
+            "test": 22
+          },
+          "max_class_prop_deviation": {
+            "train": 3.333333333332966e-05,
+            "val_tune": 0.00026666666666666635,
+            "val_cal": 0.000266666666666672,
+            "test": 0.00010000000000000286
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 18000,
+            "val_tune": 3000,
+            "val_cal": 3000,
+            "test": 6000
+          },
+          "min_class_count": {
+            "train": 65,
+            "val_tune": 11,
+            "val_cal": 10,
+            "test": 22
+          },
+          "max_class_prop_deviation": {
+            "train": 3.333333333332966e-05,
+            "val_tune": 0.00026666666666666505,
+            "val_cal": 0.00030000000000000165,
+            "test": 0.00010000000000000286
+          }
+        }
+      ]
+    },
+    {
+      "ds_id": "DS9",
+      "status": "GENERATED",
+      "split_file": "DS9_splits.npz",
+      "split_sha256": "a0c253aea63c7f62a68a2ec71f02769a5faa9fbb9734d17f0af364cd16684124",
+      "source_sha256": "57fa76629e21c78743431c42e1888a478bf8c9fffe21d1f176af5bfae4a58675",
+      "n_samples": 25200,
+      "n_classes": 42,
+      "seed_reports": [
+        {
+          "seed": 42,
+          "sizes": {
+            "train": 15120,
+            "val_tune": 2520,
+            "val_cal": 2520,
+            "test": 5040
+          },
+          "min_class_count": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 123,
+          "sizes": {
+            "train": 15120,
+            "val_tune": 2520,
+            "val_cal": 2520,
+            "test": 5040
+          },
+          "min_class_count": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        },
+        {
+          "seed": 999,
+          "sizes": {
+            "train": 15120,
+            "val_tune": 2520,
+            "val_cal": 2520,
+            "test": 5040
+          },
+          "min_class_count": {
+            "train": 360,
+            "val_tune": 60,
+            "val_cal": 60,
+            "test": 120
+          },
+          "max_class_prop_deviation": {
+            "train": 0.0,
+            "val_tune": 0.0,
+            "val_cal": 0.0,
+            "test": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

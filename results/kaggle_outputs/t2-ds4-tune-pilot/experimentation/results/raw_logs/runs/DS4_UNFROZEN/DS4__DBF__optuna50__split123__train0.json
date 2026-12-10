@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.0",
+  "dataset": "DS4",
+  "method": "DBF",
+  "arm": "optuna50",
+  "split_seed": 123,
+  "train_seed": 0,
+  "hparams": {
+    "lr": 0.002918180281969617,
+    "weight_decay": 2.3967234930303685e-06,
+    "dropout": 0.0,
+    "hidden_layers": 2,
+    "width": 256,
+    "gamma": 0.10871251162562129
+  },
+  "training": {
+    "best_epoch": 104,
+    "epochs_run": 124,
+    "best_val_nll": 1.5286511182785034,
+    "model_path": "models/DS4__DBF__optuna50__split123__train0.pt",
+    "seconds": 18.5
+  },
+  "test_sets": [
+    "P1_r0.1",
+    "P1_r0.3",
+    "P1_r0.5",
+    "P2_r0.1",
+    "P2_r0.3",
+    "P2_r0.5",
+    "P3_r0.1_s0.1",
+    "P3_r0.1_s0.25",
+    "P3_r0.1_s0.5",
+    "P3_r0.1_s1.0",
+    "P3_r0.1_s2.0",
+    "P3_r0.3_s0.1",
+    "P3_r0.3_s0.25",
+    "P3_r0.3_s0.5",
+    "P3_r0.3_s1.0",
+    "P3_r0.3_s2.0",
+    "P3_r0.5_s0.1",
+    "P3_r0.5_s0.25",
+    "P3_r0.5_s0.5",
+    "P3_r0.5_s1.0",
+    "P3_r0.5_s2.0",
+    "P4",
+    "clean"
+  ],
+  "metrics": {
+    "clean": {
+      "acc": 0.6904761904761905,
+      "nll": 1.5491185188293457,
+      "brier": 0.5592897534370422,
+      "ece": 0.32826277987942803,
+      "aurc": 0.11970781238426093,
+      "risk_80": 0.23809523809523808,
+      "auroc_misclassification": 0.8115384615384615,
+      "mean_score": 0.5911267399787903
+    },
+    "P1_r0.1": {
+      "acc": 0.6738095238095239,
+      "nll": 1.606830358505249,
+      "brier": 0.5791721343994141,
+      "ece": 0.31937950163015294,
+      "aurc": 0.13969443325687353,
+      "risk_80": 0.2619047619047619,
+      "auroc_misclassification": 0.7935828325294679,
+      "mean_score": 0.5950006246566772,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.6318342151675486,
+      "mean_score_clean": 0.589690625667572,
+      "mean_score_corrupted": 0.6427899599075317
+    },
+    "P1_r0.3": {
+      "acc": 0.6309523809523809,
+      "nll": 1.6923418045043945,
+      "brier": 0.6117324233055115,
+      "ece": 0.2991556599381425,
+      "aurc": 0.17062248812207775,
+      "risk_80": 0.3125,
+      "auroc_misclassification": 0.7807912355447353,
+      "mean_score": 0.6077777147293091,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.581767627685995,
+      "mean_score_clean": 0.5950447916984558,
+      "mean_score_corrupted": 0.6374878883361816
+    },
+    "P1_r0.5": {
+      "acc": 0.6214285714285714,
+      "nll": 1.7780802249908447,
+      "brier": 0.6376309394836426,
+      "ece": 0.30171448967996095,
+      "aurc": 0.1814756998759385,
+      "risk_80": 0.31547619047619047,
+      "auroc_misclassification": 0.7688619002867539,
+      "mean_score": 0.6204735040664673,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.5873696145124716,
+      "mean_score_clean": 0.5992704629898071,
+      "mean_score_corrupted": 0.6416766047477722
+    },
+    "P2_r0.1": {
+      "acc": 0.6642857142857143,
+      "nll": 1.6145211458206177,
+      "brier": 0.5815366506576538,
+      "ece": 0.30862168786781174,
+      "aurc": 0.15500828943651718,
+      "risk_80": 0.2708333333333333,
+      "auroc_misclassification": 0.7913520933424846,
+      "mean_score": 0.5943286418914795,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.5806878306878307,
+      "mean_score_clean": 0.5915011167526245,
+      "mean_score_corrupted": 0.6197764277458191
+    },
+    "P2_r0.3": {
+      "acc": 0.638095238095238,
+      "nll": 1.703664779663086,
+      "brier": 0.6131665706634521,
+      "ece": 0.30311530863954905,
+      "aurc": 0.1666631762118939,
+      "risk_80": 0.2976190476190476,
+      "auroc_misclassification": 0.7796789080911233,
+      "mean_score": 0.6077347993850708,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5925116078177304,
+      "mean_score_clean": 0.5945833325386047,
+      "mean_score_corrupted": 0.6384216547012329
+    },
+    "P2_r0.5": {
+      "acc": 0.5928571428571429,
+      "nll": 1.7889246940612793,
+      "brier": 0.6454859375953674,
+      "ece": 0.27203219369763415,
+      "aurc": 0.20916915617982446,
+      "risk_80": 0.35119047619047616,
+      "auroc_misclassification": 0.7669508443129242,
+      "mean_score": 0.6165674924850464,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.6293650793650792,
+      "mean_score_clean": 0.588334321975708,
+      "mean_score_corrupted": 0.6448006629943848
+    },
+    "P3_r0.1_s0.1": {
+      "acc": 0.6904761904761905,
+      "nll": 1.553580641746521,
+      "brier": 0.5600951313972473,
+      "ece": 0.32842728233053564,
+      "aurc": 0.11990534418071147,
+      "risk_80": 0.23809523809523808,
+      "auroc_misclassification": 0.8109283819628647,
+      "mean_score": 0.5913270711898804,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.54673721340388,
+      "mean_score_clean": 0.5885453224182129,
+      "mean_score_corrupted": 0.6163627505302429
+    },
+    "P3_r0.1_s0.25": {
+      "acc": 0.6880952380952381,
+      "nll": 1.555637001991272,
+      "brier": 0.5622165203094482,
+      "ece": 0.3289849183566513,
+      "aurc": 0.12196748462017744,
+      "risk_80": 0.23511904761904762,
+      "auroc_misclassification": 0.8102432710848148,
+      "mean_score": 0.5928177833557129,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.5493827160493827,
+      "mean_score_clean": 0.5905994176864624,
+      "mean_score_corrupted": 0.6127835512161255
+    },
+    "P3_r0.1_s0.5": {
+      "acc": 0.680952380952381,
+      "nll": 1.5670044422149658,
+      "brier": 0.5651860237121582,
+      "ece": 0.3215211450166646,
+      "aurc": 0.12583250814752023,
+      "risk_80": 0.24702380952380953,
+      "auroc_misclassification": 0.8085794802212711,
+      "mean_score": 0.5905896425247192,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.564625850340136,
+      "mean_score_clean": 0.5874711275100708,
+      "mean_score_corrupted": 0.618657112121582
+    },
+    "P3_r0.1_s1.0": {
+      "acc": 0.6857142857142857,
+      "nll": 1.5669476985931396,
+      "brier": 0.5667501091957092,
+      "ece": 0.3283630396993387,
+      "aurc": 0.12876253816575342,
+      "risk_80": 0.24702380952380953,
+      "auroc_misclassification": 0.7969013047138047,
+      "mean_score": 0.5925472974777222,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.4663013353489544,
+      "mean_score_clean": 0.5944837331771851,
+      "mean_score_corrupted": 0.5751192569732666
+    },
+    "P3_r0.1_s2.0": {
+      "acc": 0.6642857142857143,
+      "nll": 1.6078729629516602,
+      "brier": 0.5800226330757141,
+      "ece": 0.30710306697125944,
+      "aurc": 0.1520288240925984,
+      "risk_80": 0.27380952380952384,
+      "auroc_misclassification": 0.7712702407280307,
+      "mean_score": 0.5919122695922852,
+      "n_corrupted": 42,
+      "auroc_corrupted": 0.528092718568909,
+      "mean_score_clean": 0.5904147624969482,
+      "mean_score_corrupted": 0.605389416217804
+    },
+    "P3_r0.3_s0.1": {
+      "acc": 0.6857142857142857,
+      "nll": 1.5564090013504028,
+      "brier": 0.560419499874115,
+      "ece": 0.3235088504141285,
+      "aurc": 0.12106489207910827,
+      "risk_80": 0.24404761904761904,
+      "auroc_misclassification": 0.8149463383838383,
+      "mean_score": 0.5911045670509338,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5173037468955836,
+      "mean_score_clean": 0.5868160724639893,
+      "mean_score_corrupted": 0.601111114025116
+    },
+    "P3_r0.3_s0.25": {
+      "acc": 0.6761904761904762,
+      "nll": 1.565435528755188,
+      "brier": 0.564935564994812,
+      "ece": 0.315719321804742,
+      "aurc": 0.12850338940579953,
+      "risk_80": 0.25297619047619047,
+      "auroc_misclassification": 0.8080727009113504,
+      "mean_score": 0.5908093452453613,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5237825288845697,
+      "mean_score_clean": 0.5869361162185669,
+      "mean_score_corrupted": 0.5998468399047852
+    },
+    "P3_r0.3_s0.5": {
+      "acc": 0.6738095238095239,
+      "nll": 1.5798218250274658,
+      "brier": 0.5732287168502808,
+      "ece": 0.32204113691335634,
+      "aurc": 0.13075036125081654,
+      "risk_80": 0.25595238095238093,
+      "auroc_misclassification": 0.8059116349849114,
+      "mean_score": 0.5936501026153564,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5224057877119102,
+      "mean_score_clean": 0.5904408097267151,
+      "mean_score_corrupted": 0.6011385321617126
+    },
+    "P3_r0.3_s1.0": {
+      "acc": 0.6404761904761904,
+      "nll": 1.6617250442504883,
+      "brier": 0.6012778282165527,
+      "ece": 0.2972919820142644,
+      "aurc": 0.1684450406372371,
+      "risk_80": 0.3005952380952381,
+      "auroc_misclassification": 0.7637558777911815,
+      "mean_score": 0.5983859896659851,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5428949357520786,
+      "mean_score_clean": 0.5922951102256775,
+      "mean_score_corrupted": 0.6125980019569397
+    },
+    "P3_r0.3_s2.0": {
+      "acc": 0.6428571428571429,
+      "nll": 1.6684404611587524,
+      "brier": 0.605034589767456,
+      "ece": 0.3070219454488585,
+      "aurc": 0.1827951565702744,
+      "risk_80": 0.30357142857142855,
+      "auroc_misclassification": 0.7389382716049382,
+      "mean_score": 0.60137540102005,
+      "n_corrupted": 126,
+      "auroc_corrupted": 0.5654356980887593,
+      "mean_score_clean": 0.5922494530677795,
+      "mean_score_corrupted": 0.6226692795753479
+    },
+    "P3_r0.5_s0.1": {
+      "acc": 0.6952380952380952,
+      "nll": 1.5488927364349365,
+      "brier": 0.5598651170730591,
+      "ece": 0.33369375226043524,
+      "aurc": 0.11916544826103732,
+      "risk_80": 0.22916666666666666,
+      "auroc_misclassification": 0.8062392979452055,
+      "mean_score": 0.590006947517395,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.5347165532879818,
+      "mean_score_clean": 0.5825724601745605,
+      "mean_score_corrupted": 0.597441554069519
+    },
+    "P3_r0.5_s0.25": {
+      "acc": 0.6857142857142857,
+      "nll": 1.5736814737319946,
+      "brier": 0.567144513130188,
+      "ece": 0.32836400417699696,
+      "aurc": 0.12156251641425977,
+      "risk_80": 0.23214285714285715,
+      "auroc_misclassification": 0.8175242003367003,
+      "mean_score": 0.5939168334007263,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.5324943310657595,
+      "mean_score_clean": 0.5877728462219238,
+      "mean_score_corrupted": 0.6000608205795288
+    },
+    "P3_r0.5_s0.5": {
+      "acc": 0.6666666666666666,
+      "nll": 1.618298888206482,
+      "brier": 0.5849228501319885,
+      "ece": 0.3183334697392725,
+      "aurc": 0.14372322303756188,
+      "risk_80": 0.27976190476190477,
+      "auroc_misclassification": 0.780969387755102,
+      "mean_score": 0.5965416431427002,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.5567120181405896,
+      "mean_score_clean": 0.5799626111984253,
+      "mean_score_corrupted": 0.6131207942962646
+    },
+    "P3_r0.5_s1.0": {
+      "acc": 0.6285714285714286,
+      "nll": 1.6884876489639282,
+      "brier": 0.6112635135650635,
+      "ece": 0.2863034908438013,
+      "aurc": 0.19399814539352517,
+      "risk_80": 0.3392857142857143,
+      "auroc_misclassification": 0.7259372571872572,
+      "mean_score": 0.596496045589447,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.5168253968253969,
+      "mean_score_clean": 0.5919798612594604,
+      "mean_score_corrupted": 0.6010122299194336
+    },
+    "P3_r0.5_s2.0": {
+      "acc": 0.5857142857142857,
+      "nll": 1.8055329322814941,
+      "brier": 0.6492790579795837,
+      "ece": 0.2567930185369083,
+      "aurc": 0.23865876792194504,
+      "risk_80": 0.37797619047619047,
+      "auroc_misclassification": 0.7147229230912998,
+      "mean_score": 0.6024079918861389,
+      "n_corrupted": 210,
+      "auroc_corrupted": 0.6035600907029477,
+      "mean_score_clean": 0.5803828835487366,
+      "mean_score_corrupted": 0.6244331002235413
+    },
+    "P4": {
+      "acc": 0.6904761904761905,
+      "nll": 1.5491185188293457,
+      "brier": 0.5592897534370422,
+      "ece": 0.32826277987942803,
+      "aurc": 0.11970781238426093,
+      "risk_80": 0.23809523809523808,
+      "auroc_misclassification": 0.8115384615384615,
+      "mean_score": 0.5911267399787903,
+      "n_corrupted": 299,
+      "auroc_corrupted": 0.8869233533265154,
+      "mean_score_clean": 0.44447067379951477,
+      "mean_score_corrupted": 0.6504758596420288
+    }
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.1.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "git_commit": "unknown"
+  },
+  "generated_at_utc": "2026-12-09T22:15:05.244225+00:00",
+  "scaler": "standard (train-only)",
+  "p4_fraction": 0.7119047619047619,
+  "p4_qualifies": true,
+  "p4_aux_seed": 100,
+  "train_fraction": 1.0,
+  "n_train": 1260,
+  "freeze_status": "UNFROZEN",
+  "exploratory": {
+    "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+    "liu_2d": {
+      "clean": {
+        "m_empty_mean": 0.0747436851973898,
+        "m_empty_max": 0.13770989582190835,
+        "difbetp_mean": 0.37846064827063797,
+        "difbetp_max": 0.500258555198782
+      },
+      "P1_r0.1": {
+        "m_empty_mean": 0.13139071987251158,
+        "m_empty_max": 0.23768037827660576,
+        "difbetp_mean": 0.483822636129732,
+        "difbetp_max": 0.6074550180031405
+      },
+      "P1_r0.3": {
+        "m_empty_mean": 0.15580683894977637,
+        "m_empty_max": 0.27992987345748976,
+        "difbetp_mean": 0.5133008159282482,
+        "difbetp_max": 0.6488249562378696
+      },
+      "P1_r0.5": {
+        "m_empty_mean": 0.13625992437702739,
+        "m_empty_max": 0.2505878637886305,
+        "difbetp_mean": 0.49585818325077496,
+        "difbetp_max": 0.6343864174205466
+      },
+      "P2_r0.1": {
+        "m_empty_mean": 0.1264753298774463,
+        "m_empty_max": 0.25846622053479223,
+        "difbetp_mean": 0.5158130155743703,
+        "difbetp_max": 0.6538693574086473
+      },
+      "P2_r0.3": {
+        "m_empty_mean": 0.15755885642937828,
+        "m_empty_max": 0.2839204787194348,
+        "difbetp_mean": 0.5125554293037529,
+        "difbetp_max": 0.6447013066488462
+      },
+      "P2_r0.5": {
+        "m_empty_mean": 0.14096439170627614,
+        "m_empty_max": 0.26348850208097174,
+        "difbetp_mean": 0.5091403333234099,
+        "difbetp_max": 0.6426287659291107
+      },
+      "P3_r0.1_s0.1": {
+        "m_empty_mean": 0.07366638441619253,
+        "m_empty_max": 0.13516530568105808,
+        "difbetp_mean": 0.3792324469504588,
+        "difbetp_max": 0.5035010728801208
+      },
+      "P3_r0.1_s0.25": {
+        "m_empty_mean": 0.10146513394412941,
+        "m_empty_max": 0.17457404512879984,
+        "difbetp_mean": 0.43176467298159776,
+        "difbetp_max": 0.5535277566743078
+      },
+      "P3_r0.1_s0.5": {
+        "m_empty_mean": 0.12561189170099307,
+        "m_empty_max": 0.20267933787877085,
+        "difbetp_mean": 0.42505343835961157,
+        "difbetp_max": 0.520751082553806
+      },
+      "P3_r0.1_s1.0": {
+        "m_empty_mean": 0.10174049907158683,
+        "m_empty_max": 0.17846703674697623,
+        "difbetp_mean": 0.4179295459094698,
+        "difbetp_max": 0.5436073820023641
+      },
+      "P3_r0.1_s2.0": {
+        "m_empty_mean": 0.15260606566620724,
+        "m_empty_max": 0.28103237092179106,
+        "difbetp_mean": 0.5593982730604216,
+        "difbetp_max": 0.7324854997982987
+      },
+      "P3_r0.3_s0.1": {
+        "m_empty_mean": 0.07589580250445029,
+        "m_empty_max": 0.1334081832802939,
+        "difbetp_mean": 0.37187434033424327,
+        "difbetp_max": 0.4901748385296589
+      },
+      "P3_r0.3_s0.25": {
+        "m_empty_mean": 0.08070523262542348,
+        "m_empty_max": 0.15151484995052752,
+        "difbetp_mean": 0.3920223621811916,
+        "difbetp_max": 0.5110453091033997
+      },
+      "P3_r0.3_s0.5": {
+        "m_empty_mean": 0.11197587317126664,
+        "m_empty_max": 0.20247326770774146,
+        "difbetp_mean": 0.44763405066141776,
+        "difbetp_max": 0.5817791703460202
+      },
+      "P3_r0.3_s1.0": {
+        "m_empty_mean": 0.1291410219756907,
+        "m_empty_max": 0.24885668640413025,
+        "difbetp_mean": 0.49210749609349225,
+        "difbetp_max": 0.6192674398739296
+      },
+      "P3_r0.3_s2.0": {
+        "m_empty_mean": 0.195285991710237,
+        "m_empty_max": 0.3523781259974748,
+        "difbetp_mean": 0.5643144028388227,
+        "difbetp_max": 0.7166930545715342
+      },
+      "P3_r0.5_s0.1": {
+        "m_empty_mean": 0.07946623298050179,
+        "m_empty_max": 0.14976560692334778,
+        "difbetp_mean": 0.3860012424863946,
+        "difbetp_max": 0.5089095777385073
+      },
+      "P3_r0.5_s0.25": {
+        "m_empty_mean": 0.08201908846650156,
+        "m_empty_max": 0.14712364829181176,
+        "difbetp_mean": 0.39066099921210573,
+        "difbetp_max": 0.512324397022174
+      },
+      "P3_r0.5_s0.5": {
+        "m_empty_mean": 0.10127016873988469,
+        "m_empty_max": 0.18641935762762182,
+        "difbetp_mean": 0.42661805179588264,
+        "difbetp_max": 0.5516028604335316
+      },
+      "P3_r0.5_s1.0": {
+        "m_empty_mean": 0.12245196303233283,
+        "m_empty_max": 0.221924931937051,
+        "difbetp_mean": 0.46345646748796177,
+        "difbetp_max": 0.6002850770992298
+      },
+      "P3_r0.5_s2.0": {
+        "m_empty_mean": 0.1761221080426829,
+        "m_empty_max": 0.3261590068085108,
+        "difbetp_mean": 0.5483271460295852,
+        "difbetp_max": 0.6873927554640867
+      }
+    },
+    "probe1": {
+      "P1_r0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.0763623714447021,
+          "1": 0.9610502123832703,
+          "2": 0.9440335035324097
+        },
+        "fused": 0.8843931555747986
+      },
+      "P1_r0.3": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.9950563311576843,
+          "1": 0.6715266704559326,
+          "2": 0.9015378355979919
+        },
+        "fused": 0.8579806685447693
+      },
+      "P1_r0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.8865808844566345,
+          "1": 0.7910261750221252,
+          "2": 0.8929609060287476
+        },
+        "fused": 0.8507130742073059
+      },
+      "P2_r0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.9945376515388489,
+          "1": 1.374150037765503,
+          "2": 1.3317331075668335
+        },
+        "fused": 0.9582385420799255
+      },
+      "P2_r0.3": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.85542231798172,
+          "1": 1.1373906135559082,
+          "2": 1.0994287729263306
+        },
+        "fused": 0.871666669845581
+      },
+      "P2_r0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.2523001432418823,
+          "1": 1.0091370344161987,
+          "2": 1.0817110538482666
+        },
+        "fused": 0.8667597770690918
+      },
+      "P3_r0.1_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.034360647201538,
+          "1": 0.9880715608596802,
+          "2": 0.9555591940879822
+        },
+        "fused": 0.9953523278236389
+      },
+      "P3_r0.1_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.018087387084961,
+          "1": 0.9265033602714539,
+          "2": 0.976800799369812
+        },
+        "fused": 0.9548314809799194
+      },
+      "P3_r0.1_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.1053518056869507,
+          "1": 1.1333529949188232,
+          "2": 1.2156211137771606
+        },
+        "fused": 1.0064011812210083
+      },
+      "P3_r0.1_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.157782793045044,
+          "1": 1.2248817682266235,
+          "2": 1.0927891731262207
+        },
+        "fused": 0.9592620134353638
+      },
+      "P3_r0.1_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 2.0770986080169678,
+          "1": 1.429068684577942,
+          "2": 1.871094822883606
+        },
+        "fused": 0.9500423669815063
+      },
+      "P3_r0.3_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.9999110698699951,
+          "1": 0.9856771230697632,
+          "2": 1.014147162437439
+        },
+        "fused": 1.0054576396942139
+      },
+      "P3_r0.3_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.068703055381775,
+          "1": 1.0014755725860596,
+          "2": 0.9994135499000549
+        },
+        "fused": 1.002681016921997
+      },
+      "P3_r0.3_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.1143362522125244,
+          "1": 1.1096731424331665,
+          "2": 1.0593901872634888
+        },
+        "fused": 0.9683707356452942
+      },
+      "P3_r0.3_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.3269920349121094,
+          "1": 1.1714832782745361,
+          "2": 1.3772250413894653
+        },
+        "fused": 0.9426848292350769
+      },
+      "P3_r0.3_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 2.56699800491333,
+          "1": 2.0470380783081055,
+          "2": 1.7780861854553223
+        },
+        "fused": 0.9051507115364075
+      },
+      "P3_r0.5_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 0.9990917444229126,
+          "1": 1.0180723667144775,
+          "2": 1.0225902795791626
+        },
+        "fused": 1.00046968460083
+      },
+      "P3_r0.5_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.018152117729187,
+          "1": 0.9742076992988586,
+          "2": 0.9176076650619507
+        },
+        "fused": 0.9895046949386597
+      },
+      "P3_r0.5_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.111501693725586,
+          "1": 0.9639781713485718,
+          "2": 1.0098628997802734
+        },
+        "fused": 0.9677826762199402
+      },
+      "P3_r0.5_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 1.2808232307434082,
+          "1": 1.0412482023239136,
+          "2": 1.1786103248596191
+        },
+        "fused": 0.9660094380378723
+      },
+      "P3_r0.5_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "per_view": {
+          "0": 2.7070281505584717,
+          "1": 1.74985671043396,
+          "2": 1.9680767059326172
+        },
+        "fused": 0.9345331788063049
+      }
+    },
+    "probe2": {
+      "clean": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.008230595404367168,
+        "C_iqr": 0.10713679477511438,
+        "C_p95": 0.3455966261566514,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0082989117685823,
+        "r_sing": 0.0
+      },
+      "P1_r0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.011953608375645295,
+        "C_iqr": 0.12429253518685299,
+        "C_p95": 0.3886677913897481,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0120982258977245,
+        "r_sing": 0.0
+      },
+      "P1_r0.3": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.0157498462176388,
+        "C_iqr": 0.15436880244073437,
+        "C_p95": 0.4268197036913041,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.01600187936778,
+        "r_sing": 0.0
+      },
+      "P1_r0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.020437896278986456,
+        "C_iqr": 0.17088444186451468,
+        "C_p95": 0.44187983730562425,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0208643202229002,
+        "r_sing": 0.0
+      },
+      "P2_r0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.010976642793979524,
+        "C_iqr": 0.11380086682485495,
+        "C_p95": 0.3948624544079435,
+        "C_max": 0.747909855501141,
+        "K_median": 1.0110984705665902,
+        "r_sing": 0.0
+      },
+      "P2_r0.3": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.017176080394504644,
+        "C_iqr": 0.14730939428653633,
+        "C_p95": 0.4368598784442648,
+        "C_max": 0.7513585901480256,
+        "K_median": 1.0174762714901977,
+        "r_sing": 0.0
+      },
+      "P2_r0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.022930549597812454,
+        "C_iqr": 0.16781223825275043,
+        "C_p95": 0.46421218495621536,
+        "C_max": 0.8327063027610249,
+        "K_median": 1.0234687221461383,
+        "r_sing": 0.0
+      },
+      "P3_r0.1_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.007736410533692649,
+        "C_iqr": 0.10639587075653102,
+        "C_p95": 0.3460450736446182,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0077967327243302,
+        "r_sing": 0.0
+      },
+      "P3_r0.1_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.009467847428396445,
+        "C_iqr": 0.11004509725499084,
+        "C_p95": 0.3494656565821184,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0095583536416464,
+        "r_sing": 0.0
+      },
+      "P3_r0.1_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.009467847428396445,
+        "C_iqr": 0.11222784289899643,
+        "C_p95": 0.3641797549402369,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0095583536416464,
+        "r_sing": 0.0
+      },
+      "P3_r0.1_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.010350369399293555,
+        "C_iqr": 0.11535934885441963,
+        "C_p95": 0.3671321939155429,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0104586748931923,
+        "r_sing": 0.0
+      },
+      "P3_r0.1_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.011327783021323819,
+        "C_iqr": 0.1206986748013268,
+        "C_p95": 0.40353551621322425,
+        "C_max": 0.7473297089602983,
+        "K_median": 1.0114575726027684,
+        "r_sing": 0.0
+      },
+      "P3_r0.3_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.008973807663894873,
+        "C_iqr": 0.109336741829961,
+        "C_p95": 0.3458977147187954,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.009055068597867,
+        "r_sing": 0.0
+      },
+      "P3_r0.3_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.009278746510801433,
+        "C_iqr": 0.11104162114952634,
+        "C_p95": 0.36387782859350926,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0093656492160203,
+        "r_sing": 0.0
+      },
+      "P3_r0.3_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.012156922193064756,
+        "C_iqr": 0.12711958197596585,
+        "C_p95": 0.3886677913897481,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0123065328645735,
+        "r_sing": 0.0
+      },
+      "P3_r0.3_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.01617098306791609,
+        "C_iqr": 0.1392776318511785,
+        "C_p95": 0.4304184764500026,
+        "C_max": 0.7602990736390219,
+        "K_median": 1.0164368344387782,
+        "r_sing": 0.0
+      },
+      "P3_r0.3_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.01838733262466443,
+        "C_iqr": 0.16297324546646164,
+        "C_p95": 0.49784503859297163,
+        "C_max": 0.8046322966051462,
+        "K_median": 1.0187317771951778,
+        "r_sing": 0.0
+      },
+      "P3_r0.5_s0.1": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.009802377138411495,
+        "C_iqr": 0.11192190421787043,
+        "C_p95": 0.3577884353222477,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0098994152104703,
+        "r_sing": 0.0
+      },
+      "P3_r0.5_s0.25": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.007666766281071014,
+        "C_iqr": 0.10510107553736228,
+        "C_p95": 0.3501379150923099,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0077259998442685,
+        "r_sing": 0.0
+      },
+      "P3_r0.5_s0.5": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.01352394150238799,
+        "C_iqr": 0.12743096494962639,
+        "C_p95": 0.3949226235422007,
+        "C_max": 0.7279729448325478,
+        "K_median": 1.0137093460321345,
+        "r_sing": 0.0
+      },
+      "P3_r0.5_s1.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.016942678658277865,
+        "C_iqr": 0.15806962853222106,
+        "C_p95": 0.4251088666752366,
+        "C_max": 0.7344773969699637,
+        "K_median": 1.0172346803254577,
+        "r_sing": 0.0
+      },
+      "P3_r0.5_s2.0": {
+        "label": "EXPLORATORY (not part of confirmatory Holm tests)",
+        "n_pairs": 3,
+        "C_median": 0.027590285892155564,
+        "C_iqr": 0.2001840155726986,
+        "C_p95": 0.516641240927825,
+        "C_max": 0.8101263706169233,
+        "K_median": 1.028373110743936,
+        "r_sing": 0.0
+      }
+    }
+  }
+}

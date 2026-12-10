@@ -1,0 +1,15 @@
+[{"stream_name":"stdout","time":13.608925134,"data":"[t2-ds8-tune-a] step 0: phases/phase_2_pilot_ds1/tune_ds1.py --dataset DS8 --device cpu --methods TMC ETMC RCML DBF\n"}
+,{"stream_name":"stdout","time":26.309959608,"data":"DS8: split seed 42, train 18000, val_tune 3000\n"}
+,{"stream_name":"stdout","time":3749.72659768,"data":"TMC        best val_tune NLL=2.1929 (trial 27, epoch 1) {'lr': 0.007249946993398065, 'weight_decay': 1.6558308658849956e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256} [3723s]\n"}
+,{"stream_name":"stdout","time":7721.275620651,"data":"ETMC       best val_tune NLL=2.2571 (trial 33, epoch 1) {'lr': 0.00416672163637437, 'weight_decay': 2.5014238139057252e-05, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256} [3972s]\n"}
+,{"stream_name":"stdout","time":10571.954076247,"data":"RCML       best val_tune NLL=2.4532 (trial 46, epoch 1) {'lr': 0.008795190600185005, 'weight_decay': 2.483843876465529e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.006026302028185875} [2851s]\n"}
+,{"stream_name":"stdout","time":14360.643903432,"data":"DBF        best val_tune NLL=2.6224 (trial 38, epoch 2) {'lr': 0.00846987956845425, 'weight_decay': 1.7991184613311185e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.021645030296222504} [3789s]\n"}
+,{"stream_name":"stdout","time":14362.132378516,"data":"[t2-ds8-tune-a] step 0 rc=0 in 14349s\n"}
+,{"stream_name":"stdout","time":14362.147239437,"data":"[t2-ds8-tune-a] done\n"}
+,{"stream_name":"stderr","time":14365.646326873,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14365.646385816,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14366.317964371,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14366.318012897,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14367.575715413,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14369.175186874,"data":"[NbConvertApp] Writing 292433 bytes to __results__.html\n"}
+]

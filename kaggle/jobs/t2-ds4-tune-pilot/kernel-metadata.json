@@ -1,0 +1,15 @@
+{
+  "id": "fahimshakiltamim/t2-ds4-tune-pilot",
+  "title": "t2-ds4-tune-pilot",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "fahimshakiltamim/team2-tamim-bundle"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,175 @@
+[{"stream_name":"stdout","time":9.630654632,"data":"[t2-ds4-tune-pilot] step 0: phases/phase_2_pilot_ds1/tune_ds1.py --dataset DS4 --device cpu\n"}
+,{"stream_name":"stdout","time":17.972268771,"data":"DS4: split seed 42, train 1260, val_tune 210\n"}
+,{"stream_name":"stdout","time":779.20254322,"data":"TMC        best val_tune NLL=1.0849 (trial 39, epoch 200) {'lr': 0.004299367950620089, 'weight_decay': 6.853881629050772e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256} [761s]\n"}
+,{"stream_name":"stdout","time":1716.47438523,"data":"ETMC       best val_tune NLL=1.0641 (trial 43, epoch 132) {'lr': 0.002124645096343727, 'weight_decay': 9.582945208112345e-05, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256} [937s]\n"}
+,{"stream_name":"stdout","time":2623.604503057,"data":"RCML       best val_tune NLL=1.2499 (trial 40, epoch 186) {'lr': 0.003276518357904036, 'weight_decay': 9.26430974667425e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256, 'gamma': 0.05397889423809554} [907s]\n"}
+,{"stream_name":"stdout","time":3698.794398681,"data":"DBF        best val_tune NLL=1.4002 (trial 49, epoch 184) {'lr': 0.002918180281969617, 'weight_decay': 2.3967234930303685e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256, 'gamma': 0.10871251162562129} [1075s]\n"}
+,{"stream_name":"stdout","time":7593.08310293,"data":"TMUR       best val_tune NLL=0.8894 (trial 35, epoch 102) {'lr': 0.004128161037107324, 'weight_decay': 3.6351136608449967e-05, 'dropout': 0.0, 'beta': 0.0031668444190796436, 'schedule_epochs': 200} [3894s]\n"}
+,{"stream_name":"stdout","time":8175.937342382,"data":"B1         best val_tune NLL=0.7442 (trial 26, epoch 197) {'lr': 0.002909677615205751, 'weight_decay': 3.8686415695940786e-05, 'dropout': 0.5, 'hidden_layers': 2, 'width': 256} [583s]\n"}
+,{"stream_name":"stdout","time":8331.081247281,"data":"B2-Concat  best val_tune NLL=0.7483 (trial 9, epoch 149) {'lr': 0.000433648556324277, 'weight_decay': 0.00010051506084660803, 'dropout': 0.2, 'hidden_layers': 2, 'width': 128} [155s]\n"}
+,{"stream_name":"stdout","time":8748.765205241,"data":"B2-MCD     best val_tune NLL=0.7870 (trial 29, epoch 82) {'lr': 0.008667850771239391, 'weight_decay': 0.0007179782632646404, 'dropout': 0.1, 'hidden_layers': 2, 'width': 256} [418s]\n"}
+,{"stream_name":"stdout","time":8749.957327765,"data":"[t2-ds4-tune-pilot] step 0 rc=0 in 8740s\n"}
+,{"stream_name":"stdout","time":8749.957365701,"data":"[t2-ds4-tune-pilot] step 1: phases/phase_2_pilot_ds1/run_pilot.py --dataset DS4 --device cpu --allow-unfrozen\n"}
+,{"stream_name":"stdout","time":8776.157811397,"data":"[DS4 optuna50 s42 t0] TMC        acc=0.7024 nll=1.1701 ece=0.1216 | P2_r0.3 AUROC=0.483 | P4 AUROC=0.8823808593204724\n"}
+,{"stream_name":"stdout","time":8800.330551591,"data":"[DS4 optuna50 s42 t0] ETMC       acc=0.7452 nll=1.0174 ece=0.0788 | P2_r0.3 AUROC=0.497 | P4 AUROC=0.8736424802479132\n"}
+,{"stream_name":"stdout","time":8825.288826109,"data":"[DS4 optuna50 s42 t0] RCML       acc=0.6929 nll=1.2957 ece=0.1743 | P2_r0.3 AUROC=0.420 | P4 AUROC=0.8513358831904855\n"}
+,{"stream_name":"stdout","time":8855.019406115,"data":"[DS4 optuna50 s42 t0] DBF        acc=0.7000 nll=1.4531 ece=0.2930 | P2_r0.3 AUROC=0.630 | P4 AUROC=0.8922918004411067\n"}
+,{"stream_name":"stdout","time":9009.643301446,"data":"[DS4 optuna50 s42 t0] TMUR       acc=0.7357 nll=1.0323 ece=0.0655 | P2_r0.3 AUROC=0.626 | P4 AUROC=0.7971467656830175\n"}
+,{"stream_name":"stdout","time":9030.900582878,"data":"[DS4 optuna50 s42 t0] B1         acc=0.7857 nll=0.9106 ece=0.1534 | P2_r0.3 AUROC=0.627 | P4 AUROC=0.9229738406990704\n"}
+,{"stream_name":"stdout","time":9031.052481844,"data":"[DS4 optuna50 s42 t0] B1-PV      acc=0.7500 nll=0.9343 ece=0.1179 | P2_r0.3 AUROC=0.626 | P4 AUROC=0.9294787682514866\n"}
+,{"stream_name":"stdout","time":9031.188816217,"data":"[DS4 optuna50 s42 t0] B4         acc=0.7857 nll=0.9106 ece=0.1534 | P2_r0.3 AUROC=0.649 | P4 AUROC=0.8777045702001731\n"}
+,{"stream_name":"stdout","time":9031.354142649,"data":"[DS4 optuna50 s42 t0] B5         acc=0.7857 nll=0.9106 ece=0.1534 | P2_r0.3 AUROC=0.682 | P4 AUROC=0.8834557078645413\n"}
+,{"stream_name":"stdout","time":9035.323886082,"data":"[DS4 optuna50 s42 t0] B2-Concat  acc=0.7310 nll=0.8620 ece=0.0435 | P2_r0.3 AUROC=0.578 | P4 AUROC=0.8730003629358719\n"}
+,{"stream_name":"stdout","time":9050.592898477,"data":"[DS4 optuna50 s42 t0] B2-MCD     acc=0.7452 nll=0.9625 ece=0.1563 | P2_r0.3 AUROC=0.631 | P4 AUROC=0.9140400346184987\n"}
+,{"stream_name":"stdout","time":9131.161345797,"data":"[DS4 optuna50 s42 t0] B3         acc=0.8000 nll=0.8821 ece=0.1713 | P2_r0.3 AUROC=0.616 | P4 AUROC=0.9286970602194368\n"}
+,{"stream_name":"stdout","time":9146.667993748,"data":"[DS4 optuna50 s42 t1] TMC        acc=0.7190 nll=1.1446 ece=0.1449 | P2_r0.3 AUROC=0.457 | P4 AUROC=0.8808174432563723\n"}
+,{"stream_name":"stdout","time":9172.047867537,"data":"[DS4 optuna50 s42 t1] ETMC       acc=0.7405 nll=1.0008 ece=0.0643 | P2_r0.3 AUROC=0.521 | P4 AUROC=0.8707948295597309\n"}
+,{"stream_name":"stdout","time":9196.843192921,"data":"[DS4 optuna50 s42 t1] RCML       acc=0.6714 nll=1.3400 ece=0.1507 | P2_r0.3 AUROC=0.421 | P4 AUROC=0.8453334822301013\n"}
+,{"stream_name":"stdout","time":9222.702317624,"data":"[DS4 optuna50 s42 t1] DBF        acc=0.7190 nll=1.4661 ece=0.3266 | P2_r0.3 AUROC=0.614 | P4 AUROC=0.9006393254976408\n"}
+,{"stream_name":"stdout","time":9358.984894252,"data":"[DS4 optuna50 s42 t1] TMUR       acc=0.7595 nll=1.0168 ece=0.0632 | P2_r0.3 AUROC=0.636 | P4 AUROC=0.808202350707725\n"}
+,{"stream_name":"stdout","time":9375.593124935,"data":"[DS4 optuna50 s42 t1] B1         acc=0.7786 nll=0.9301 ece=0.1536 | P2_r0.3 AUROC=0.620 | P4 AUROC=0.9202936988748988\n"}
+,{"stream_name":"stdout","time":9375.744393082,"data":"[DS4 optuna50 s42 t1] B1-PV      acc=0.7762 nll=0.9212 ece=0.1447 | P2_r0.3 AUROC=0.620 | P4 AUROC=0.9187302828107988\n"}
+,{"stream_name":"stdout","time":9375.8864649,"data":"[DS4 optuna50 s42 t1] B4         acc=0.7786 nll=0.9301 ece=0.1536 | P2_r0.3 AUROC=0.650 | P4 AUROC=0.8913984198330493\n"}
+,{"stream_name":"stdout","time":9376.04719258,"data":"[DS4 optuna50 s42 t1] B5         acc=0.7786 nll=0.9301 ece=0.1536 | P2_r0.3 AUROC=0.699 | P4 AUROC=0.8899187582009548\n"}
+,{"stream_name":"stdout","time":9378.870237764,"data":"[DS4 optuna50 s42 t1] B2-Concat  acc=0.7190 nll=0.8979 ece=0.0560 | P2_r0.3 AUROC=0.565 | P4 AUROC=0.8691476590636253\n"}
+,{"stream_name":"stdout","time":9392.638351977,"data":"[DS4 optuna50 s42 t1] B2-MCD     acc=0.7452 nll=0.9940 ece=0.1735 | P2_r0.3 AUROC=0.614 | P4 AUROC=0.909266031994193\n"}
+,{"stream_name":"stdout","time":9459.562914556,"data":"[DS4 optuna50 s42 t1] B3         acc=0.7929 nll=0.8709 ece=0.1768 | P2_r0.3 AUROC=0.613 | P4 AUROC=0.9286133057874312\n"}
+,{"stream_name":"stdout","time":9475.047163342,"data":"[DS4 optuna50 s42 t2] TMC        acc=0.7214 nll=1.1432 ece=0.1531 | P2_r0.3 AUROC=0.468 | P4 AUROC=0.8676679974315308\n"}
+,{"stream_name":"stdout","time":9488.345382781,"data":"[DS4 optuna50 s42 t2] ETMC       acc=0.7167 nll=1.1478 ece=0.0998 | P2_r0.3 AUROC=0.503 | P4 AUROC=0.8657137273514056\n"}
+,{"stream_name":"stdout","time":9510.898717687,"data":"[DS4 optuna50 s42 t2] RCML       acc=0.6738 nll=1.3491 ece=0.1750 | P2_r0.3 AUROC=0.426 | P4 AUROC=0.8554119322147463\n"}
+,{"stream_name":"stdout","time":9533.046659081,"data":"[DS4 optuna50 s42 t2] DBF        acc=0.6929 nll=1.5262 ece=0.3107 | P2_r0.3 AUROC=0.596 | P4 AUROC=0.9054133281219464\n"}
+,{"stream_name":"stdout","time":9637.253096785,"data":"[DS4 optuna50 s42 t2] TMUR       acc=0.7357 nll=1.0503 ece=0.0626 | P2_r0.3 AUROC=0.641 | P4 AUROC=0.7877941874424188\n"}
+,{"stream_name":"stdout","time":9650.97322525,"data":"[DS4 optuna50 s42 t2] B1         acc=0.7833 nll=0.9024 ece=0.1517 | P2_r0.3 AUROC=0.609 | P4 AUROC=0.9111365476423127\n"}
+,{"stream_name":"stdout","time":9651.129832179,"data":"[DS4 optuna50 s42 t2] B1-PV      acc=0.7524 nll=0.9512 ece=0.1125 | P2_r0.3 AUROC=0.621 | P4 AUROC=0.9126999637064128\n"}
+,{"stream_name":"stdout","time":9651.265993195,"data":"[DS4 optuna50 s42 t2] B4         acc=0.7833 nll=0.9024 ece=0.1517 | P2_r0.3 AUROC=0.617 | P4 AUROC=0.8777045702001731\n"}
+,{"stream_name":"stdout","time":9651.424267034,"data":"[DS4 optuna50 s42 t2] B5         acc=0.7833 nll=0.9024 ece=0.1517 | P2_r0.3 AUROC=0.677 | P4 AUROC=0.8655043412713923\n"}
+,{"stream_name":"stdout","time":9654.748696251,"data":"[DS4 optuna50 s42 t2] B2-Concat  acc=0.7262 nll=0.8600 ece=0.0311 | P2_r0.3 AUROC=0.577 | P4 AUROC=0.8765459672240989\n"}
+,{"stream_name":"stdout","time":9667.195979144,"data":"[DS4 optuna50 s42 t2] B2-MCD     acc=0.7286 nll=1.0411 ece=0.1632 | P2_r0.3 AUROC=0.589 | P4 AUROC=0.9020910689857338\n"}
+,{"stream_name":"stdout","time":9746.070436915,"data":"[DS4 optuna50 s42 t2] B3         acc=0.7833 nll=0.8903 ece=0.1604 | P2_r0.3 AUROC=0.617 | P4 AUROC=0.9317401379156314\n"}
+,{"stream_name":"stdout","time":9776.066009317,"data":"[DS4 defaults s42 t0] TMC        acc=0.1143 nll=3.0080 ece=0.0621 | P2_r0.3 AUROC=0.419 | P4 AUROC=0.5378317056328302\n"}
+,{"stream_name":"stdout","time":9779.333615263,"data":"[DS4 defaults s42 t0] ETMC       acc=0.0310 nll=3.0410 ece=0.0206 | P2_r0.3 AUROC=0.435 | P4 AUROC=0.5176745256650555\n"}
+,{"stream_name":"stdout","time":9804.145912122,"data":"[DS4 defaults s42 t0] RCML       acc=0.4286 nll=2.8395 ece=0.3626 | P2_r0.3 AUROC=0.441 | P4 AUROC=0.8057939561342935\n"}
+,{"stream_name":"stdout","time":9869.122703367,"data":"[DS4 defaults s42 t0] DBF        acc=0.4905 nll=2.7706 ece=0.4173 | P2_r0.3 AUROC=0.446 | P4 AUROC=0.8256551905560487\n"}
+,{"stream_name":"stdout","time":10255.907589668,"data":"[DS4 defaults s42 t0] TMUR       acc=0.7310 nll=1.0891 ece=0.0647 | P2_r0.3 AUROC=0.625 | P4 AUROC=0.7829732662523429\n"}
+,{"stream_name":"stdout","time":10280.373933179,"data":"[DS4 defaults s42 t1] TMC        acc=0.1286 nll=3.0163 ece=0.0774 | P2_r0.3 AUROC=0.419 | P4 AUROC=0.5330801354772944\n"}
+,{"stream_name":"stdout","time":10333.639208953,"data":"[DS4 defaults s42 t1] ETMC       acc=0.0738 nll=3.0227 ece=0.0232 | P2_r0.3 AUROC=0.436 | P4 AUROC=0.5078754398079642\n"}
+,{"stream_name":"stdout","time":10358.246889862,"data":"[DS4 defaults s42 t1] RCML       acc=0.4286 nll=2.8393 ece=0.3626 | P2_r0.3 AUROC=0.442 | P4 AUROC=0.8052020650422544\n"}
+,{"stream_name":"stdout","time":10423.188495722,"data":"[DS4 defaults s42 t1] DBF        acc=0.5000 nll=2.7710 ece=0.4271 | P2_r0.3 AUROC=0.448 | P4 AUROC=0.8256880733944953\n"}
+,{"stream_name":"stdout","time":10773.769836219,"data":"[DS4 defaults s42 t1] TMUR       acc=0.7333 nll=1.0232 ece=0.0968 | P2_r0.3 AUROC=0.609 | P4 AUROC=0.7893196540725397\n"}
+,{"stream_name":"stdout","time":10798.792956467,"data":"[DS4 defaults s42 t2] TMC        acc=0.1119 nll=3.0101 ece=0.0600 | P2_r0.3 AUROC=0.430 | P4 AUROC=0.5282627996448654\n"}
+,{"stream_name":"stdout","time":10852.186378231,"data":"[DS4 defaults s42 t2] ETMC       acc=0.0929 nll=3.0188 ece=0.0417 | P2_r0.3 AUROC=0.443 | P4 AUROC=0.5190884877182598\n"}
+,{"stream_name":"stdout","time":10877.548220154,"data":"[DS4 defaults s42 t2] RCML       acc=0.4286 nll=2.8393 ece=0.3626 | P2_r0.3 AUROC=0.442 | P4 AUROC=0.8038538686659433\n"}
+,{"stream_name":"stdout","time":10944.539291678,"data":"[DS4 defaults s42 t2] DBF        acc=0.4929 nll=2.7701 ece=0.4197 | P2_r0.3 AUROC=0.447 | P4 AUROC=0.8267074413863404\n"}
+,{"stream_name":"stdout","time":11279.846355792,"data":"[DS4 defaults s42 t2] TMUR       acc=0.7357 nll=1.0919 ece=0.0703 | P2_r0.3 AUROC=0.594 | P4 AUROC=0.7868534411890435\n"}
+,{"stream_name":"stdout","time":11304.555489644,"data":"[DS4 optuna50 s123 t0] TMC        acc=0.7286 nll=1.2102 ece=0.1351 | P2_r0.3 AUROC=0.512 | P4 AUROC=0.8331628845462838\n"}
+,{"stream_name":"stdout","time":11320.232405936,"data":"[DS4 optuna50 s123 t0] ETMC       acc=0.7071 nll=1.1958 ece=0.0856 | P2_r0.3 AUROC=0.517 | P4 AUROC=0.8122115039111087\n"}
+,{"stream_name":"stdout","time":11343.650028126,"data":"[DS4 optuna50 s123 t0] RCML       acc=0.7000 nll=1.3227 ece=0.1849 | P2_r0.3 AUROC=0.475 | P4 AUROC=0.8185135023079688\n"}
+,{"stream_name":"stdout","time":11362.335096412,"data":"[DS4 optuna50 s123 t0] DBF        acc=0.6905 nll=1.5491 ece=0.3283 | P2_r0.3 AUROC=0.593 | P4 AUROC=0.8869233533265154\n"}
+,{"stream_name":"stdout","time":11419.300224534,"data":"[DS4 optuna50 s123 t0] TMUR       acc=0.7071 nll=1.1775 ece=0.0964 | P2_r0.3 AUROC=0.557 | P4 AUROC=0.8127090301003345\n"}
+,{"stream_name":"stdout","time":11434.233192182,"data":"[DS4 optuna50 s123 t0] B1         acc=0.7548 nll=0.9927 ece=0.1673 | P2_r0.3 AUROC=0.615 | P4 AUROC=0.8905718787141712\n"}
+,{"stream_name":"stdout","time":11434.383491729,"data":"[DS4 optuna50 s123 t0] B1-PV      acc=0.7476 nll=0.9894 ece=0.1564 | P2_r0.3 AUROC=0.616 | P4 AUROC=0.8950219740733575\n"}
+,{"stream_name":"stdout","time":11434.51643503,"data":"[DS4 optuna50 s123 t0] B4         acc=0.7548 nll=0.9927 ece=0.1673 | P2_r0.3 AUROC=0.652 | P4 AUROC=0.8731584620912684\n"}
+,{"stream_name":"stdout","time":11434.67737383,"data":"[DS4 optuna50 s123 t0] B5         acc=0.7548 nll=0.9927 ece=0.1673 | P2_r0.3 AUROC=0.697 | P4 AUROC=0.8654468061582686\n"}
+,{"stream_name":"stdout","time":11437.875062253,"data":"[DS4 optuna50 s123 t0] B2-Concat  acc=0.7095 nll=0.9860 ece=0.0597 | P2_r0.3 AUROC=0.552 | P4 AUROC=0.8331628845462836\n"}
+,{"stream_name":"stdout","time":11448.356639341,"data":"[DS4 optuna50 s123 t0] B2-MCD     acc=0.7452 nll=1.0144 ece=0.1833 | P2_r0.3 AUROC=0.611 | P4 AUROC=0.9067691202078554\n"}
+,{"stream_name":"stdout","time":11513.549817707,"data":"[DS4 optuna50 s123 t0] B3         acc=0.7690 nll=0.9500 ece=0.1891 | P2_r0.3 AUROC=0.615 | P4 AUROC=0.9024848669117442\n"}
+,{"stream_name":"stdout","time":11530.213705529,"data":"[DS4 optuna50 s123 t1] TMC        acc=0.7071 nll=1.1864 ece=0.1280 | P2_r0.3 AUROC=0.505 | P4 AUROC=0.833770972110893\n"}
+,{"stream_name":"stdout","time":11545.651373629,"data":"[DS4 optuna50 s123 t1] ETMC       acc=0.7048 nll=1.2083 ece=0.0895 | P2_r0.3 AUROC=0.523 | P4 AUROC=0.8362033223693303\n"}
+,{"stream_name":"stdout","time":11562.147206262,"data":"[DS4 optuna50 s123 t1] RCML       acc=0.6738 nll=1.3991 ece=0.2132 | P2_r0.3 AUROC=0.463 | P4 AUROC=0.8259211144586639\n"}
+,{"stream_name":"stdout","time":11576.935108573,"data":"[DS4 optuna50 s123 t1] DBF        acc=0.7286 nll=1.5353 ece=0.3805 | P2_r0.3 AUROC=0.559 | P4 AUROC=0.8563254926891292\n"}
+,{"stream_name":"stdout","time":11647.130424491,"data":"[DS4 optuna50 s123 t1] TMUR       acc=0.7167 nll=1.1605 ece=0.0703 | P2_r0.3 AUROC=0.583 | P4 AUROC=0.7971198761712596\n"}
+,{"stream_name":"stdout","time":11661.34033577,"data":"[DS4 optuna50 s123 t1] B1         acc=0.7429 nll=0.9922 ece=0.1768 | P2_r0.3 AUROC=0.624 | P4 AUROC=0.8887476160203434\n"}
+,{"stream_name":"stdout","time":11661.504079259,"data":"[DS4 optuna50 s123 t1] B1-PV      acc=0.7357 nll=0.9900 ece=0.1598 | P2_r0.3 AUROC=0.623 | P4 AUROC=0.8930595096603002\n"}
+,{"stream_name":"stdout","time":11661.645118441,"data":"[DS4 optuna50 s123 t1] B4         acc=0.7429 nll=0.9922 ece=0.1768 | P2_r0.3 AUROC=0.654 | P4 AUROC=0.862406368335222\n"}
+,{"stream_name":"stdout","time":11661.814163533,"data":"[DS4 optuna50 s123 t1] B5         acc=0.7429 nll=0.9922 ece=0.1768 | P2_r0.3 AUROC=0.696 | P4 AUROC=0.8600845794521683\n"}
+,{"stream_name":"stdout","time":11664.614076814,"data":"[DS4 optuna50 s123 t1] B2-Concat  acc=0.7190 nll=1.0277 ece=0.0662 | P2_r0.3 AUROC=0.571 | P4 AUROC=0.840100610851599\n"}
+,{"stream_name":"stdout","time":11677.488184701,"data":"[DS4 optuna50 s123 t1] B2-MCD     acc=0.7476 nll=1.0570 ece=0.1842 | P2_r0.3 AUROC=0.625 | P4 AUROC=0.9056082257663285\n"}
+,{"stream_name":"stdout","time":11739.2453015,"data":"[DS4 optuna50 s123 t1] B3         acc=0.7714 nll=0.9455 ece=0.1876 | P2_r0.3 AUROC=0.615 | P4 AUROC=0.9055805854224827\n"}
+,{"stream_name":"stdout","time":11753.150344722,"data":"[DS4 optuna50 s123 t2] TMC        acc=0.6929 nll=1.2453 ece=0.1446 | P2_r0.3 AUROC=0.511 | P4 AUROC=0.82185798391332\n"}
+,{"stream_name":"stdout","time":11767.76469456,"data":"[DS4 optuna50 s123 t2] ETMC       acc=0.6952 nll=1.2449 ece=0.0898 | P2_r0.3 AUROC=0.535 | P4 AUROC=0.8137317228226318\n"}
+,{"stream_name":"stdout","time":11790.264827576,"data":"[DS4 optuna50 s123 t2] RCML       acc=0.6714 nll=1.3576 ece=0.1614 | P2_r0.3 AUROC=0.455 | P4 AUROC=0.812349705630338\n"}
+,{"stream_name":"stdout","time":11814.309195504,"data":"[DS4 optuna50 s123 t2] DBF        acc=0.7024 nll=1.5018 ece=0.3193 | P2_r0.3 AUROC=0.618 | P4 AUROC=0.8783272063904475\n"}
+,{"stream_name":"stdout","time":11871.312313088,"data":"[DS4 optuna50 s123 t2] TMUR       acc=0.7262 nll=1.1653 ece=0.1167 | P2_r0.3 AUROC=0.588 | P4 AUROC=0.787362834793665\n"}
+,{"stream_name":"stdout","time":11881.452373296,"data":"[DS4 optuna50 s123 t2] B1         acc=0.7571 nll=0.9953 ece=0.1737 | P2_r0.3 AUROC=0.620 | P4 AUROC=0.8893833439287984\n"}
+,{"stream_name":"stdout","time":11881.604833845,"data":"[DS4 optuna50 s123 t2] B1-PV      acc=0.7476 nll=1.0073 ece=0.1616 | P2_r0.3 AUROC=0.623 | P4 AUROC=0.8869509936703612\n"}
+,{"stream_name":"stdout","time":11881.742463842,"data":"[DS4 optuna50 s123 t2] B4         acc=0.7571 nll=0.9953 ece=0.1737 | P2_r0.3 AUROC=0.655 | P4 AUROC=0.8906962602614776\n"}
+,{"stream_name":"stdout","time":11881.905460988,"data":"[DS4 optuna50 s123 t2] B5         acc=0.7571 nll=0.9953 ece=0.1737 | P2_r0.3 AUROC=0.703 | P4 AUROC=0.8803173111473507\n"}
+,{"stream_name":"stdout","time":11884.741496331,"data":"[DS4 optuna50 s123 t2] B2-Concat  acc=0.7167 nll=1.0120 ece=0.0472 | P2_r0.3 AUROC=0.571 | P4 AUROC=0.8297907625970868\n"}
+,{"stream_name":"stdout","time":11895.295215425,"data":"[DS4 optuna50 s123 t2] B2-MCD     acc=0.7214 nll=1.0742 ece=0.1633 | P2_r0.3 AUROC=0.594 | P4 AUROC=0.8989469028994721\n"}
+,{"stream_name":"stdout","time":11964.462665579,"data":"[DS4 optuna50 s123 t2] B3         acc=0.7714 nll=0.9510 ece=0.1866 | P2_r0.3 AUROC=0.618 | P4 AUROC=0.9027059896625115\n"}
+,{"stream_name":"stdout","time":11995.095347947,"data":"[DS4 defaults s123 t0] TMC        acc=0.1095 nll=3.0025 ece=0.0557 | P2_r0.3 AUROC=0.479 | P4 AUROC=0.5324780675399592\n"}
+,{"stream_name":"stdout","time":11998.303455583,"data":"[DS4 defaults s123 t0] ETMC       acc=0.0429 nll=3.0417 ece=0.0085 | P2_r0.3 AUROC=0.477 | P4 AUROC=0.5034551135680808\n"}
+,{"stream_name":"stdout","time":12023.796100965,"data":"[DS4 defaults s123 t0] RCML       acc=0.4119 nll=2.8513 ece=0.3445 | P2_r0.3 AUROC=0.506 | P4 AUROC=0.7271061170532389\n"}
+,{"stream_name":"stdout","time":12090.230137795,"data":"[DS4 defaults s123 t0] DBF        acc=0.4500 nll=2.7817 ece=0.3750 | P2_r0.3 AUROC=0.498 | P4 AUROC=0.7325742098305492\n"}
+,{"stream_name":"stdout","time":12391.408671024,"data":"[DS4 defaults s123 t0] TMUR       acc=0.7119 nll=1.2011 ece=0.0878 | P2_r0.3 AUROC=0.557 | P4 AUROC=0.810779954332412\n"}
+,{"stream_name":"stdout","time":12415.988649013,"data":"[DS4 defaults s123 t1] TMC        acc=0.1024 nll=3.0083 ece=0.0494 | P2_r0.3 AUROC=0.480 | P4 AUROC=0.5500540800384569\n"}
+,{"stream_name":"stdout","time":12469.584011319,"data":"[DS4 defaults s123 t1] ETMC       acc=0.0667 nll=3.0147 ece=0.0243 | P2_r0.3 AUROC=0.475 | P4 AUROC=0.5248467732243721\n"}
+,{"stream_name":"stdout","time":12493.890698639,"data":"[DS4 defaults s123 t1] RCML       acc=0.4095 nll=2.8517 ece=0.3421 | P2_r0.3 AUROC=0.505 | P4 AUROC=0.7272262949164765\n"}
+,{"stream_name":"stdout","time":12559.718058839,"data":"[DS4 defaults s123 t1] DBF        acc=0.4548 nll=2.7832 ece=0.3800 | P2_r0.3 AUROC=0.499 | P4 AUROC=0.7338961663261626\n"}
+,{"stream_name":"stdout","time":12900.834987969,"data":"[DS4 defaults s123 t1] TMUR       acc=0.7310 nll=1.1250 ece=0.0776 | P2_r0.3 AUROC=0.588 | P4 AUROC=0.7979810118976084\n"}
+,{"stream_name":"stdout","time":12925.320800338,"data":"[DS4 defaults s123 t2] TMC        acc=0.1071 nll=3.0038 ece=0.0536 | P2_r0.3 AUROC=0.484 | P4 AUROC=0.5299543324119698\n"}
+,{"stream_name":"stdout","time":12928.466782675,"data":"[DS4 defaults s123 t2] ETMC       acc=0.0452 nll=3.0452 ece=0.0078 | P2_r0.3 AUROC=0.465 | P4 AUROC=0.4360052878259824\n"}
+,{"stream_name":"stdout","time":12953.178088457,"data":"[DS4 defaults s123 t2] RCML       acc=0.4119 nll=2.8524 ece=0.3446 | P2_r0.3 AUROC=0.506 | P4 AUROC=0.7245222929936307\n"}
+,{"stream_name":"stdout","time":13016.964159345,"data":"[DS4 defaults s123 t2] DBF        acc=0.4500 nll=2.7839 ece=0.3752 | P2_r0.3 AUROC=0.500 | P4 AUROC=0.7337158995313063\n"}
+,{"stream_name":"stdout","time":13460.572568432,"data":"[DS4 defaults s123 t2] TMUR       acc=0.6976 nll=1.1959 ece=0.0778 | P2_r0.3 AUROC=0.591 | P4 AUROC=0.7992128349957938\n"}
+,{"stream_name":"stdout","time":13483.693834318,"data":"[DS4 optuna50 s999 t0] TMC        acc=0.7000 nll=1.1800 ece=0.1026 | P2_r0.3 AUROC=0.566 | P4 AUROC=0.8531766136386666\n"}
+,{"stream_name":"stdout","time":13499.29678038,"data":"[DS4 optuna50 s999 t0] ETMC       acc=0.7071 nll=1.1643 ece=0.1016 | P2_r0.3 AUROC=0.577 | P4 AUROC=0.867514439152903\n"}
+,{"stream_name":"stdout","time":13514.632627468,"data":"[DS4 optuna50 s999 t0] RCML       acc=0.6905 nll=1.3845 ece=0.2341 | P2_r0.3 AUROC=0.504 | P4 AUROC=0.8207771810720439\n"}
+,{"stream_name":"stdout","time":13535.281041698,"data":"[DS4 optuna50 s999 t0] DBF        acc=0.6976 nll=1.4869 ece=0.3112 | P2_r0.3 AUROC=0.685 | P4 AUROC=0.8861333468436517\n"}
+,{"stream_name":"stdout","time":13577.588625495,"data":"[DS4 optuna50 s999 t0] TMUR       acc=0.7643 nll=1.0597 ece=0.1146 | P2_r0.3 AUROC=0.664 | P4 AUROC=0.8254889046509272\n"}
+,{"stream_name":"stdout","time":13589.04104513,"data":"[DS4 optuna50 s999 t0] B1         acc=0.7738 nll=0.9523 ece=0.1819 | P2_r0.3 AUROC=0.667 | P4 AUROC=0.9019404194953896\n"}
+,{"stream_name":"stdout","time":13589.194712649,"data":"[DS4 optuna50 s999 t0] B1-PV      acc=0.7476 nll=0.9576 ece=0.1455 | P2_r0.3 AUROC=0.676 | P4 AUROC=0.9018897558009931\n"}
+,{"stream_name":"stdout","time":13589.328710437,"data":"[DS4 optuna50 s999 t0] B4         acc=0.7738 nll=0.9523 ece=0.1819 | P2_r0.3 AUROC=0.647 | P4 AUROC=0.9076907488094031\n"}
+,{"stream_name":"stdout","time":13589.487105337,"data":"[DS4 optuna50 s999 t0] B5         acc=0.7738 nll=0.9523 ece=0.1819 | P2_r0.3 AUROC=0.721 | P4 AUROC=0.8913517073665013\n"}
+,{"stream_name":"stdout","time":13593.474000899,"data":"[DS4 optuna50 s999 t0] B2-Concat  acc=0.7333 nll=0.8373 ece=0.0522 | P2_r0.3 AUROC=0.663 | P4 AUROC=0.8570523862600062\n"}
+,{"stream_name":"stdout","time":13603.193845625,"data":"[DS4 optuna50 s999 t0] B2-MCD     acc=0.7405 nll=1.0005 ece=0.1781 | P2_r0.3 AUROC=0.666 | P4 AUROC=0.9082480494477657\n"}
+,{"stream_name":"stdout","time":13664.089946574,"data":"[DS4 optuna50 s999 t0] B3         acc=0.7643 nll=0.9273 ece=0.1696 | P2_r0.3 AUROC=0.673 | P4 AUROC=0.9082480494477657\n"}
+,{"stream_name":"stdout","time":13676.711505595,"data":"[DS4 optuna50 s999 t1] TMC        acc=0.6976 nll=1.2688 ece=0.1463 | P2_r0.3 AUROC=0.539 | P4 AUROC=0.8425879015097781\n"}
+,{"stream_name":"stdout","time":13691.325500691,"data":"[DS4 optuna50 s999 t1] ETMC       acc=0.6881 nll=1.2178 ece=0.0751 | P2_r0.3 AUROC=0.585 | P4 AUROC=0.8651332455162631\n"}
+,{"stream_name":"stdout","time":13706.031311374,"data":"[DS4 optuna50 s999 t1] RCML       acc=0.6738 nll=1.3753 ece=0.2143 | P2_r0.3 AUROC=0.509 | P4 AUROC=0.7892643631573615\n"}
+,{"stream_name":"stdout","time":13733.290491899,"data":"[DS4 optuna50 s999 t1] DBF        acc=0.7167 nll=1.3748 ece=0.2974 | P2_r0.3 AUROC=0.735 | P4 AUROC=0.8641199716283312\n"}
+,{"stream_name":"stdout","time":13755.958430798,"data":"[DS4 optuna50 s999 t1] TMUR       acc=0.7476 nll=1.0256 ece=0.1082 | P2_r0.3 AUROC=0.646 | P4 AUROC=0.8177373594082481\n"}
+,{"stream_name":"stdout","time":13774.856342379,"data":"[DS4 optuna50 s999 t1] B1         acc=0.7595 nll=0.9190 ece=0.1569 | P2_r0.3 AUROC=0.673 | P4 AUROC=0.892871618198399\n"}
+,{"stream_name":"stdout","time":13775.012682193,"data":"[DS4 optuna50 s999 t1] B1-PV      acc=0.7571 nll=0.9524 ece=0.1416 | P2_r0.3 AUROC=0.674 | P4 AUROC=0.8857787009828758\n"}
+,{"stream_name":"stdout","time":13775.145876655,"data":"[DS4 optuna50 s999 t1] B4         acc=0.7595 nll=0.9190 ece=0.1569 | P2_r0.3 AUROC=0.649 | P4 AUROC=0.881383625493971\n"}
+,{"stream_name":"stdout","time":13775.305457092,"data":"[DS4 optuna50 s999 t1] B5         acc=0.7595 nll=0.9190 ece=0.1569 | P2_r0.3 AUROC=0.719 | P4 AUROC=0.8635120072955721\n"}
+,{"stream_name":"stdout","time":13778.385902222,"data":"[DS4 optuna50 s999 t1] B2-Concat  acc=0.7405 nll=0.8530 ece=0.0632 | P2_r0.3 AUROC=0.661 | P4 AUROC=0.8584963015503091\n"}
+,{"stream_name":"stdout","time":13790.352045386,"data":"[DS4 optuna50 s999 t1] B2-MCD     acc=0.7238 nll=0.9861 ece=0.1169 | P2_r0.3 AUROC=0.663 | P4 AUROC=0.8967220589725403\n"}
+,{"stream_name":"stdout","time":13855.843605456,"data":"[DS4 optuna50 s999 t1] B3         acc=0.7643 nll=0.9219 ece=0.1804 | P2_r0.3 AUROC=0.673 | P4 AUROC=0.9087293545445333\n"}
+,{"stream_name":"stdout","time":13869.328138189,"data":"[DS4 optuna50 s999 t2] TMC        acc=0.6952 nll=1.2145 ece=0.1358 | P2_r0.3 AUROC=0.547 | P4 AUROC=0.8385348059580505\n"}
+,{"stream_name":"stdout","time":13883.897027379,"data":"[DS4 optuna50 s999 t2] ETMC       acc=0.6929 nll=1.2041 ece=0.0767 | P2_r0.3 AUROC=0.595 | P4 AUROC=0.8747340156044179\n"}
+,{"stream_name":"stdout","time":13898.11748743,"data":"[DS4 optuna50 s999 t2] RCML       acc=0.6619 nll=1.4099 ece=0.2031 | P2_r0.3 AUROC=0.508 | P4 AUROC=0.8260208734420914\n"}
+,{"stream_name":"stdout","time":13916.732777452,"data":"[DS4 optuna50 s999 t2] DBF        acc=0.6857 nll=1.4984 ece=0.3060 | P2_r0.3 AUROC=0.666 | P4 AUROC=0.8702502786503191\n"}
+,{"stream_name":"stdout","time":14006.042327669,"data":"[DS4 optuna50 s999 t2] TMUR       acc=0.7667 nll=1.0022 ece=0.0611 | P2_r0.3 AUROC=0.639 | P4 AUROC=0.8177120275610497\n"}
+,{"stream_name":"stdout","time":14023.653682917,"data":"[DS4 optuna50 s999 t2] B1         acc=0.7595 nll=0.9369 ece=0.1618 | P2_r0.3 AUROC=0.672 | P4 AUROC=0.896012767250988\n"}
+,{"stream_name":"stdout","time":14023.80446728,"data":"[DS4 optuna50 s999 t2] B1-PV      acc=0.7452 nll=0.9309 ece=0.1344 | P2_r0.3 AUROC=0.672 | P4 AUROC=0.896012767250988\n"}
+,{"stream_name":"stdout","time":14023.939395307,"data":"[DS4 optuna50 s999 t2] B4         acc=0.7595 nll=0.9369 ece=0.1618 | P2_r0.3 AUROC=0.649 | P4 AUROC=0.8751519910831898\n"}
+,{"stream_name":"stdout","time":14024.102493488,"data":"[DS4 optuna50 s999 t2] B5         acc=0.7595 nll=0.9369 ece=0.1618 | P2_r0.3 AUROC=0.738 | P4 AUROC=0.8573563684263857\n"}
+,{"stream_name":"stdout","time":14028.176326732,"data":"[DS4 optuna50 s999 t2] B2-Concat  acc=0.7500 nll=0.8122 ece=0.0658 | P2_r0.3 AUROC=0.651 | P4 AUROC=0.842841219981761\n"}
+,{"stream_name":"stdout","time":14039.31482815,"data":"[DS4 optuna50 s999 t2] B2-MCD     acc=0.7214 nll=1.0112 ece=0.1505 | P2_r0.3 AUROC=0.692 | P4 AUROC=0.8993565710811633\n"}
+,{"stream_name":"stdout","time":14105.984269778,"data":"[DS4 optuna50 s999 t2] B3         acc=0.7619 nll=0.9195 ece=0.1739 | P2_r0.3 AUROC=0.675 | P4 AUROC=0.9105785793900091\n"}
+,{"stream_name":"stdout","time":14136.043671503,"data":"[DS4 defaults s999 t0] TMC        acc=0.1452 nll=2.9937 ece=0.0915 | P2_r0.3 AUROC=0.541 | P4 AUROC=0.5101738473167045\n"}
+,{"stream_name":"stdout","time":14139.307202635,"data":"[DS4 defaults s999 t0] ETMC       acc=0.0524 nll=3.0406 ece=0.0012 | P2_r0.3 AUROC=0.551 | P4 AUROC=0.4819954648526077\n"}
+,{"stream_name":"stdout","time":14164.334703644,"data":"[DS4 defaults s999 t0] RCML       acc=0.3952 nll=2.8277 ece=0.3270 | P2_r0.3 AUROC=0.469 | P4 AUROC=0.7952834467120181\n"}
+,{"stream_name":"stdout","time":14228.637544721,"data":"[DS4 defaults s999 t0] DBF        acc=0.4500 nll=2.7581 ece=0.3742 | P2_r0.3 AUROC=0.473 | P4 AUROC=0.8096749811035525\n"}
+,{"stream_name":"stdout","time":14548.523060414,"data":"[DS4 defaults s999 t0] TMUR       acc=0.7500 nll=1.0514 ece=0.0753 | P2_r0.3 AUROC=0.629 | P4 AUROC=0.7942252456538171\n"}
+,{"stream_name":"stdout","time":14573.121527999,"data":"[DS4 defaults s999 t1] TMC        acc=0.1357 nll=3.0039 ece=0.0829 | P2_r0.3 AUROC=0.548 | P4 AUROC=0.5106273620559335\n"}
+,{"stream_name":"stdout","time":14627.391450831,"data":"[DS4 defaults s999 t1] ETMC       acc=0.1048 nll=3.0114 ece=0.0529 | P2_r0.3 AUROC=0.548 | P4 AUROC=0.49814058956916096\n"}
+,{"stream_name":"stdout","time":14652.436688395,"data":"[DS4 defaults s999 t1] RCML       acc=0.3952 nll=2.8268 ece=0.3269 | P2_r0.3 AUROC=0.471 | P4 AUROC=0.7957067271352986\n"}
+,{"stream_name":"stdout","time":14718.1479514,"data":"[DS4 defaults s999 t1] DBF        acc=0.4595 nll=2.7584 ece=0.3840 | P2_r0.3 AUROC=0.475 | P4 AUROC=0.808798185941043\n"}
+,{"stream_name":"stdout","time":15093.578992252,"data":"[DS4 defaults s999 t1] TMUR       acc=0.7667 nll=0.9901 ece=0.0768 | P2_r0.3 AUROC=0.606 | P4 AUROC=0.8261224489795918\n"}
+,{"stream_name":"stdout","time":15118.369623464,"data":"[DS4 defaults s999 t2] TMC        acc=0.1310 nll=2.9975 ece=0.0777 | P2_r0.3 AUROC=0.545 | P4 AUROC=0.49297052154195004\n"}
+,{"stream_name":"stdout","time":15172.463981687,"data":"[DS4 defaults s999 t2] ETMC       acc=0.0929 nll=3.0077 ece=0.0405 | P2_r0.3 AUROC=0.548 | P4 AUROC=0.47921390778533635\n"}
+,{"stream_name":"stdout","time":15197.274028449,"data":"[DS4 defaults s999 t2] RCML       acc=0.3905 nll=2.8279 ece=0.3222 | P2_r0.3 AUROC=0.471 | P4 AUROC=0.7982766439909296\n"}
+,{"stream_name":"stdout","time":15262.711274488,"data":"[DS4 defaults s999 t2] DBF        acc=0.4524 nll=2.7588 ece=0.3767 | P2_r0.3 AUROC=0.475 | P4 AUROC=0.8099168556311412\n"}
+,{"stream_name":"stdout","time":15520.1558222,"data":"[DS4 defaults s999 t2] TMUR       acc=0.7429 nll=1.0975 ece=0.0641 | P2_r0.3 AUROC=0.637 | P4 AUROC=0.8492819349962207\n"}
+,{"stream_name":"stdout","time":15520.155866009,"data":"done: /kaggle/working/experimentation/results/raw_logs/runs/DS4_UNFROZEN\n"}
+,{"stream_name":"stdout","time":15521.108538458,"data":"[t2-ds4-tune-pilot] step 1 rc=0 in 6771s\n"}
+,{"stream_name":"stdout","time":15521.118491402,"data":"[t2-ds4-tune-pilot] done\n"}
+,{"stream_name":"stderr","time":15523.586807962,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15523.586844903,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15523.884643561,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15523.884694184,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15524.749813769,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15525.839098703,"data":"[NbConvertApp] Writing 292566 bytes to __results__.html\n"}
+]

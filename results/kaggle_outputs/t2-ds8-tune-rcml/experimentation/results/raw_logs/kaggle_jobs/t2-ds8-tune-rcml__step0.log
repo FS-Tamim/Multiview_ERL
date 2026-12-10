@@ -1,0 +1,2 @@
+DS8: split seed 42, train 18000, val_tune 3000
+RCML       best val_tune NLL=2.4532 (trial 46, epoch 1) {'lr': 0.008795190600185005, 'weight_decay': 2.483843876465529e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.006026302028185875} [2477s]

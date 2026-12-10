@@ -1,0 +1,22 @@
+# Keep heavy raw datasets, frozen embeddings, and per-sample .npz arrays out of Git
+# (Store raw datasets + .npz archives in the shared Private Kaggle Dataset / Drive)
+data_raw/
+*.mat
+*.wav
+*.pt
+*.pth
+*.ckpt
+results/raw_logs/**/*.npz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Kaggle job outputs: run JSONs + logs are tracked; per-sample arrays and model weights go in the GitHub Release
+results/kaggle_outputs/**/*.npz
+results/kaggle_outputs/**/.done
+*.tar.gz
+*.zip
+
+# third-party author repos (cloned at run time: Han-Zongbo/TMC, jiajunsi/RCML, TMUR @8d58cbea)
+**/_ext/

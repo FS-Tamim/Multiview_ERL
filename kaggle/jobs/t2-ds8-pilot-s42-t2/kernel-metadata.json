@@ -1,0 +1,15 @@
+{
+  "id": "zaimataheri1704054/t2-ds8-pilot-s42-t2",
+  "title": "t2-ds8-pilot-s42-t2",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "zaimataheri1704054/team2-tamim-bundle"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

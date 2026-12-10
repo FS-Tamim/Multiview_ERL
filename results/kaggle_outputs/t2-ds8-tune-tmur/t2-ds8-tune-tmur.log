@@ -1,0 +1,12 @@
+[{"stream_name":"stdout","time":8.039010618,"data":"[t2-ds8-tune-tmur] step 0: phases/phase_2_pilot_ds1/tune_ds1.py --dataset DS8 --device cpu --methods TMUR\n"}
+,{"stream_name":"stdout","time":20.756014412,"data":"DS8: split seed 42, train 18000, val_tune 3000\n"}
+,{"stream_name":"stdout","time":21409.679078317,"data":"TMUR       best val_tune NLL=1.8366 (trial 35, epoch 18) {'lr': 0.006931447307983192, 'weight_decay': 2.6841587208020223e-06, 'dropout': 0.2, 'beta': 0.7130451279406218, 'schedule_epochs': 200} [21389s]\n"}
+,{"stream_name":"stdout","time":21411.026737051,"data":"[t2-ds8-tune-tmur] step 0 rc=0 in 21403s\n"}
+,{"stream_name":"stdout","time":21411.036464371,"data":"[t2-ds8-tune-tmur] done\n"}
+,{"stream_name":"stderr","time":21413.750056109,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21413.750094979,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21414.148572311,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21414.148613541,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21415.113307783,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21416.517651856,"data":"[NbConvertApp] Writing 292273 bytes to __results__.html\n"}
+]

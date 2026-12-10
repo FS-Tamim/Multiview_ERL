@@ -1,0 +1,2 @@
+DS8: split seed 42, train 18000, val_tune 3000
+TMUR       best val_tune NLL=1.8366 (trial 35, epoch 18) {'lr': 0.006931447307983192, 'weight_decay': 2.6841587208020223e-06, 'dropout': 0.2, 'beta': 0.7130451279406218, 'schedule_epochs': 200} [21389s]

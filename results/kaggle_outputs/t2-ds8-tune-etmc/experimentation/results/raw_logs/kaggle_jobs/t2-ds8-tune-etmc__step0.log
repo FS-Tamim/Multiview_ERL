@@ -1,0 +1,2 @@
+DS8: split seed 42, train 18000, val_tune 3000
+ETMC       best val_tune NLL=2.2571 (trial 33, epoch 1) {'lr': 0.00416672163637437, 'weight_decay': 2.5014238139057252e-05, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256} [3644s]

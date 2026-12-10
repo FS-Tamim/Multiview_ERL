@@ -1,0 +1,12 @@
+[{"stream_name":"stdout","time":7.690780971,"data":"[t2-ds8-tune-b2-mcd] step 0: phases/phase_2_pilot_ds1/tune_ds1.py --dataset DS8 --device cpu --methods B2-MCD\n"}
+,{"stream_name":"stdout","time":20.162230587,"data":"DS8: split seed 42, train 18000, val_tune 3000\n"}
+,{"stream_name":"stdout","time":12681.294926869,"data":"B2-MCD     best val_tune NLL=1.9607 (trial 21, epoch 96) {'lr': 0.00047847289734653895, 'weight_decay': 9.590898620762323e-05, 'dropout': 0.1, 'hidden_layers': 2, 'width': 256} [12661s]\n"}
+,{"stream_name":"stdout","time":12682.583589029,"data":"[t2-ds8-tune-b2-mcd] step 0 rc=0 in 12675s\n"}
+,{"stream_name":"stdout","time":12682.593723842,"data":"[t2-ds8-tune-b2-mcd] done\n"}
+,{"stream_name":"stderr","time":12685.607473795,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12685.607510184,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12685.986617753,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12685.986651677,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12687.03951748,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12688.530101718,"data":"[NbConvertApp] Writing 292277 bytes to __results__.html\n"}
+]

@@ -1,0 +1,62 @@
+[{"stream_name":"stdout","time":6.056361148,"data":"Wed Dec  9 14:11:48 2026       \n"}
+,{"stream_name":"stdout","time":6.056418509,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":6.056423543,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":6.056426292,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.056428863,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":6.056431315,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":6.056433844,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":6.056436305,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":6.088035895,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":6.088093569,"data":"| N/A   39C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":6.088100256,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":6.088104977,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.088109119,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":6.088113003,"data":"| N/A   38C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":6.0881169,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":6.088120816,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":6.088573681,"data":"\n"}
+,{"stream_name":"stdout","time":6.088583922,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":6.088588566,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":6.088593306,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":6.08859734,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":6.08860183,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":6.090248517,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":6.090262102,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":143.51403698,"data":"TMC_own_setup_clean    seed=0 acc=98.00% u=0.3185 (120.8s)\n"}
+,{"stream_name":"stdout","time":247.899982781,"data":"TMC_own_setup_clean    seed=1 acc=98.00% u=0.3179 (104.4s)\n"}
+,{"stream_name":"stdout","time":352.398988641,"data":"TMC_own_setup_clean    seed=2 acc=98.00% u=0.3182 (104.5s)\n"}
+,{"stream_name":"stdout","time":456.640513428,"data":"TMC_own_setup_clean    seed=3 acc=98.00% u=0.3196 (104.2s)\n"}
+,{"stream_name":"stdout","time":560.275366222,"data":"TMC_own_setup_clean    seed=4 acc=97.50% u=0.3258 (103.6s)\n"}
+,{"stream_name":"stdout","time":560.275538279,"data":"==\u003e TMC_own_setup_clean: {'mean_pct': 97.9, 'std_pct': 0.2, 'per_seed_pct': [98.0, 98.0, 98.0, 98.0, 97.5], 'published_mean_pct': 98.51, 'published_std_pct': 0.13, 'gap_pct_points': -0.61}\n"}
+,{"stream_name":"stdout","time":666.165810551,"data":"TMC_clean              seed=0 acc=97.25% u=0.3292 (105.9s)\n"}
+,{"stream_name":"stdout","time":772.398298229,"data":"TMC_clean              seed=1 acc=96.00% u=0.3406 (106.2s)\n"}
+,{"stream_name":"stdout","time":878.167021592,"data":"TMC_clean              seed=2 acc=97.00% u=0.3342 (105.8s)\n"}
+,{"stream_name":"stdout","time":984.5848793,"data":"TMC_clean              seed=3 acc=97.75% u=0.3488 (106.4s)\n"}
+,{"stream_name":"stdout","time":1090.381041494,"data":"TMC_clean              seed=4 acc=97.00% u=0.3455 (105.8s)\n"}
+,{"stream_name":"stdout","time":1090.381263612,"data":"==\u003e TMC_clean: {'mean_pct': 97.0, 'std_pct': 0.57, 'per_seed_pct': [97.25, 96.0, 97.0, 97.75, 97.0], 'published_mean_pct': 98.51, 'published_std_pct': 0.13, 'gap_pct_points': -1.51}\n"}
+,{"stream_name":"stdout","time":1189.334379509,"data":"RCML_clean             seed=0 acc=98.25% u=0.7250 (99.0s)\n"}
+,{"stream_name":"stdout","time":1287.814639468,"data":"RCML_clean             seed=1 acc=96.00% u=0.7333 (98.5s)\n"}
+,{"stream_name":"stdout","time":1387.858934094,"data":"RCML_clean             seed=2 acc=97.25% u=0.7284 (100.0s)\n"}
+,{"stream_name":"stdout","time":1488.371454115,"data":"RCML_clean             seed=3 acc=98.00% u=0.7306 (100.5s)\n"}
+,{"stream_name":"stdout","time":1588.844774688,"data":"RCML_clean             seed=4 acc=97.25% u=0.7302 (100.5s)\n"}
+,{"stream_name":"stdout","time":1588.844922387,"data":"==\u003e RCML_clean: {'mean_pct': 97.35, 'std_pct': 0.78, 'per_seed_pct': [98.25, 96.0, 97.25, 98.0, 97.25], 'published_mean_pct': 99.4, 'published_std_pct': 0.0, 'gap_pct_points': -2.05}\n"}
+,{"stream_name":"stdout","time":1696.846906242,"data":"TMC_conflict           seed=0 acc=92.75% u=0.3355 (108.0s)\n"}
+,{"stream_name":"stdout","time":1804.016985893,"data":"TMC_conflict           seed=1 acc=92.50% u=0.3463 (107.2s)\n"}
+,{"stream_name":"stdout","time":1911.086660245,"data":"TMC_conflict           seed=2 acc=92.75% u=0.3399 (107.1s)\n"}
+,{"stream_name":"stdout","time":2017.348013343,"data":"TMC_conflict           seed=3 acc=92.00% u=0.3488 (106.3s)\n"}
+,{"stream_name":"stdout","time":2122.799694516,"data":"TMC_conflict           seed=4 acc=91.25% u=0.3458 (105.5s)\n"}
+,{"stream_name":"stdout","time":2122.799953909,"data":"==\u003e TMC_conflict: {'mean_pct': 92.25, 'std_pct': 0.57, 'per_seed_pct': [92.75, 92.5, 92.75, 92.0, 91.25], 'published_mean_pct': 92.76, 'published_std_pct': 0.15, 'gap_pct_points': -0.51}\n"}
+,{"stream_name":"stdout","time":2221.803557086,"data":"RCML_conflict          seed=0 acc=93.75% u=0.7162 (99.0s)\n"}
+,{"stream_name":"stdout","time":2320.837642875,"data":"RCML_conflict          seed=1 acc=92.25% u=0.7207 (99.0s)\n"}
+,{"stream_name":"stdout","time":2419.730068679,"data":"RCML_conflict          seed=2 acc=92.50% u=0.7177 (98.9s)\n"}
+,{"stream_name":"stdout","time":2519.193814003,"data":"RCML_conflict          seed=3 acc=93.25% u=0.7195 (99.5s)\n"}
+,{"stream_name":"stdout","time":2618.080073982,"data":"RCML_conflict          seed=4 acc=92.75% u=0.7179 (98.9s)\n"}
+,{"stream_name":"stdout","time":2618.080394749,"data":"==\u003e RCML_conflict: {'mean_pct': 92.9, 'std_pct': 0.54, 'per_seed_pct': [93.75, 92.25, 92.5, 93.25, 92.75], 'published_mean_pct': 94.4, 'published_std_pct': 0.05, 'gap_pct_points': -1.5}\n"}
+,{"stream_name":"stdout","time":2618.101746928,"data":"Saved /kaggle/working/phase1/phase1_tmc_rcml_ds1.json\n"}
+,{"stream_name":"stderr","time":2627.511649074,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2627.51169067,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2628.054120081,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2628.054154467,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2629.310291782,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2630.87690765,"data":"[NbConvertApp] Writing 304965 bytes to __results__.html\n"}
+]

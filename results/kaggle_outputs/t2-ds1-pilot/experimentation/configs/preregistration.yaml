@@ -1,0 +1,45 @@
+# Pre-Registration Freeze Template (Complete & Sign Off in HANDOFF.md & main.tex Before Step 1/2 Runs)
+
+status: "PENDING_MENTOR_FREEZE"
+freeze_date: "TO_FREEZE_BY_MENTOR"
+
+statistical_plan:
+  primary_dataset_count: 8            # DS1-DS8 (p_min = 0.0078125 for two-sided Wilcoxon)
+  minimum_statistical_fallback: 6     # DS1-DS6 (p_min = 0.03125 < 0.05; never 4)
+  external_validity_dataset: "DS9"    # Reported separately, not pooled in N_ds=8 Wilcoxon
+  alpha: 0.05
+  holm_max_pairs_per_rq: 6            # Required so alpha / m = 0.00833 > 0.0078125
+  bootstrap_resamples: 1000
+  ece_bins: 15
+  selective_risk_coverage: 0.80       # R_80
+
+frozen_hypotheses_margins:
+  H1_equivalence_delta: "TO_FREEZE_BY_MENTOR"       # Clean ECE / NLL / Brier / AURC equivalence margin
+  H2_non_inferiority_margin: "TO_FREEZE_BY_MENTOR"  # RQ2 AUROC non-inferiority margin (B5 vs Evidential)
+  H3_kendall_tau_threshold: "TO_FREEZE_BY_MENTOR"   # Threshold below which P1 vs P2 ranking collapses
+  B5_primary_score: "pairwise_disagreement"         # Reported alongside continuous JSD variant
+
+# Name at most 6 confirmatory pairs per RQ before unblinding any results:
+preregistered_holm_pairs:
+  RQ1_clean: []   # TO_FREEZE_BY_MENTOR (max 6 pairs, e.g. 5 evidential models vs best baseline)
+  RQ2_conflict: [] # TO_FREEZE_BY_MENTOR (max 6 pairs)
+  RQ4_risk_80: [] # TO_FREEZE_BY_MENTOR (max 6 pairs)
+
+exploratory_label_rule: >
+  All Stage 4 Probes (Probes 1-4), Liu 2D audit statistics, and any post-hoc pairwise comparisons
+  outside preregistered_holm_pairs MUST be labeled explicitly as exploratory in all tables and text.
+
+# Confirmatory endpoints read by phases/phase_5_statistical_synthesis/run_demsar_and_bootstrap.py.
+# The script refuses to run an RQ while any field below is TO_FREEZE_BY_MENTOR.
+#   metric   : a key of src/evaluation/metrics.all_metrics (acc, nll, brier, ece, aurc, risk_80,
+#              auroc_corrupted, auroc_misclassification)
+#   test_sets: names as written by run_pilot.py (clean, P1_r0.3, P2_r0.5, P3_r0.3_s1.0, P4, ...);
+#              per run, the metric is averaged over the listed test sets (same resampled indices)
+#   arm      : optuna50 | defaults (a pair member may override with "METHOD@arm")
+# Per-dataset value = mean over the 9 (split x train seed) runs. Friedman uses the methods named in the pairs.
+confirmatory_endpoints:
+  RQ1_clean:      {metric: "TO_FREEZE_BY_MENTOR", test_sets: "TO_FREEZE_BY_MENTOR", arm: "optuna50"}
+  RQ2_conflict:   {metric: "auroc_corrupted", test_sets: "TO_FREEZE_BY_MENTOR", arm: "optuna50"}
+  RQ4_risk_80:    {metric: "risk_80", test_sets: "TO_FREEZE_BY_MENTOR", arm: "optuna50"}
+  RQ3_p1_vs_p2:   {metric: "auroc_corrupted", p1_set: "TO_FREEZE_BY_MENTOR", p2_set: "TO_FREEZE_BY_MENTOR",
+                   arm: "optuna50", methods: "TO_FREEZE_BY_MENTOR"}

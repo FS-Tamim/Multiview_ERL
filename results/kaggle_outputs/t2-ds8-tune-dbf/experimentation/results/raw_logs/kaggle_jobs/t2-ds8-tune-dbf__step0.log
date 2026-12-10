@@ -1,0 +1,2 @@
+DS8: split seed 42, train 18000, val_tune 3000
+DBF        best val_tune NLL=2.6224 (trial 38, epoch 2) {'lr': 0.00846987956845425, 'weight_decay': 1.7991184613311185e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.021645030296222504} [3156s]

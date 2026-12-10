@@ -1,0 +1,5 @@
+DS8: split seed 42, train 18000, val_tune 3000
+TMC        best val_tune NLL=2.1929 (trial 27, epoch 1) {'lr': 0.007249946993398065, 'weight_decay': 1.6558308658849956e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256} [3723s]
+ETMC       best val_tune NLL=2.2571 (trial 33, epoch 1) {'lr': 0.00416672163637437, 'weight_decay': 2.5014238139057252e-05, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256} [3972s]
+RCML       best val_tune NLL=2.4532 (trial 46, epoch 1) {'lr': 0.008795190600185005, 'weight_decay': 2.483843876465529e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.006026302028185875} [2851s]
+DBF        best val_tune NLL=2.6224 (trial 38, epoch 2) {'lr': 0.00846987956845425, 'weight_decay': 1.7991184613311185e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256, 'gamma': 0.021645030296222504} [3789s]

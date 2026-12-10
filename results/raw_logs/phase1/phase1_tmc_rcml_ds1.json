@@ -1,0 +1,326 @@
+{
+  "phase": "P1.2",
+  "dataset": "DS1 HandWritten",
+  "generated_at_utc": "2026-12-09T14:14:13.718308+00:00",
+  "repos": {
+    "TMC": {
+      "url": "https://github.com/Han-Zongbo/TMC",
+      "commit": "a3272b8746861c76a3461943b5eee51df5b5a8fe"
+    },
+    "RCML": {
+      "url": "https://github.com/jiajunsi/RCML",
+      "commit": "c9c5ab41e6fe62a85e5f6441a4dc7b568e1fa421"
+    }
+  },
+  "published_source": "RCML/ECML paper (AAAI 2024), Table 2 (normal) and Table 3 (conflictive), HandWritten row",
+  "deviations_from_author_code": [
+    "Seeds fixed (authors' scripts are unseeded).",
+    "`.cuda()` redirected to cpu (TMC hard-codes CUDA and CUDA_VISIBLE_DEVICES=1).",
+    "RCML conflict() recipe applied to HandWritten instead of PIE (main.py hard-codes PIE).",
+    "TMC_clean/TMC_conflict use RCML's data pipeline with TMC's own model and train.py hyperparameters.",
+    "TMC data.py MinMaxScaler([0, 1]) list converted to a tuple for sklearn>=1.2 (identical scaling)."
+  ],
+  "environment": {
+    "python": "3.13.7",
+    "torch": "2.15.0",
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "device": "cpu"
+  },
+  "results": {
+    "TMC_own_setup_clean": {
+      "summary": {
+        "mean_pct": 97.9,
+        "std_pct": 0.2,
+        "per_seed_pct": [
+          98.0,
+          98.0,
+          98.0,
+          98.0,
+          97.5
+        ],
+        "published_mean_pct": 98.51,
+        "published_std_pct": 0.13,
+        "gap_pct_points": -0.61
+      },
+      "runs": [
+        {
+          "acc": 0.98,
+          "mean_u_test": 0.318490594625473,
+          "n_test": 400,
+          "seed": 0,
+          "seconds": 17.6
+        },
+        {
+          "acc": 0.98,
+          "mean_u_test": 0.3178914189338684,
+          "n_test": 400,
+          "seed": 1,
+          "seconds": 15.5
+        },
+        {
+          "acc": 0.98,
+          "mean_u_test": 0.3181718587875366,
+          "n_test": 400,
+          "seed": 2,
+          "seconds": 15.6
+        },
+        {
+          "acc": 0.98,
+          "mean_u_test": 0.31958243250846863,
+          "n_test": 400,
+          "seed": 3,
+          "seconds": 15.5
+        },
+        {
+          "acc": 0.975,
+          "mean_u_test": 0.32578110694885254,
+          "n_test": 400,
+          "seed": 4,
+          "seconds": 15.3
+        }
+      ]
+    },
+    "TMC_clean": {
+      "summary": {
+        "mean_pct": 97.0,
+        "std_pct": 0.57,
+        "per_seed_pct": [
+          97.25,
+          96.0,
+          97.0,
+          97.75,
+          97.0
+        ],
+        "published_mean_pct": 98.51,
+        "published_std_pct": 0.13,
+        "gap_pct_points": -1.51
+      },
+      "runs": [
+        {
+          "acc": 0.9725,
+          "n_test": 400,
+          "mean_u_test": 0.3292488157749176,
+          "seed": 0,
+          "seconds": 16.4
+        },
+        {
+          "acc": 0.96,
+          "n_test": 400,
+          "mean_u_test": 0.340596467256546,
+          "seed": 1,
+          "seconds": 16.5
+        },
+        {
+          "acc": 0.97,
+          "n_test": 400,
+          "mean_u_test": 0.33420464396476746,
+          "seed": 2,
+          "seconds": 16.5
+        },
+        {
+          "acc": 0.9775,
+          "n_test": 400,
+          "mean_u_test": 0.34881165623664856,
+          "seed": 3,
+          "seconds": 16.6
+        },
+        {
+          "acc": 0.97,
+          "n_test": 400,
+          "mean_u_test": 0.3454686105251312,
+          "seed": 4,
+          "seconds": 16.4
+        }
+      ]
+    },
+    "RCML_clean": {
+      "summary": {
+        "mean_pct": 97.35,
+        "std_pct": 0.78,
+        "per_seed_pct": [
+          98.25,
+          96.0,
+          97.25,
+          98.0,
+          97.25
+        ],
+        "published_mean_pct": 99.4,
+        "published_std_pct": 0.0,
+        "gap_pct_points": -2.05
+      },
+      "runs": [
+        {
+          "acc": 0.9825,
+          "n_test": 400,
+          "mean_u_test": 0.7249948382377625,
+          "seed": 0,
+          "seconds": 16.5
+        },
+        {
+          "acc": 0.96,
+          "n_test": 400,
+          "mean_u_test": 0.7332757711410522,
+          "seed": 1,
+          "seconds": 16.2
+        },
+        {
+          "acc": 0.9725,
+          "n_test": 400,
+          "mean_u_test": 0.7283989191055298,
+          "seed": 2,
+          "seconds": 16.0
+        },
+        {
+          "acc": 0.98,
+          "n_test": 400,
+          "mean_u_test": 0.7306386828422546,
+          "seed": 3,
+          "seconds": 16.1
+        },
+        {
+          "acc": 0.9725,
+          "n_test": 400,
+          "mean_u_test": 0.7301533222198486,
+          "seed": 4,
+          "seconds": 16.2
+        }
+      ]
+    },
+    "TMC_conflict": {
+      "summary": {
+        "mean_pct": 92.25,
+        "std_pct": 0.57,
+        "per_seed_pct": [
+          92.75,
+          92.5,
+          92.75,
+          92.0,
+          91.25
+        ],
+        "published_mean_pct": 92.76,
+        "published_std_pct": 0.15,
+        "gap_pct_points": -0.51
+      },
+      "runs": [
+        {
+          "acc": 0.9275,
+          "n_test": 400,
+          "mean_u_test": 0.33545440435409546,
+          "n_corrupted": 182,
+          "mean_u_clean_part": 0.32295843958854675,
+          "mean_u_corrupted_part": 0.35042208433151245,
+          "seed": 0,
+          "seconds": 16.5
+        },
+        {
+          "acc": 0.925,
+          "n_test": 400,
+          "mean_u_test": 0.3462764620780945,
+          "n_corrupted": 179,
+          "mean_u_clean_part": 0.3424135744571686,
+          "mean_u_corrupted_part": 0.35104578733444214,
+          "seed": 1,
+          "seconds": 16.4
+        },
+        {
+          "acc": 0.9275,
+          "n_test": 400,
+          "mean_u_test": 0.339908242225647,
+          "n_corrupted": 175,
+          "mean_u_clean_part": 0.3371051847934723,
+          "mean_u_corrupted_part": 0.3435122072696686,
+          "seed": 2,
+          "seconds": 15.8
+        },
+        {
+          "acc": 0.92,
+          "n_test": 400,
+          "mean_u_test": 0.3487754166126251,
+          "n_corrupted": 177,
+          "mean_u_clean_part": 0.3472764194011688,
+          "mean_u_corrupted_part": 0.350663959980011,
+          "seed": 3,
+          "seconds": 16.6
+        },
+        {
+          "acc": 0.9125,
+          "n_test": 400,
+          "mean_u_test": 0.34579136967658997,
+          "n_corrupted": 182,
+          "mean_u_clean_part": 0.34254080057144165,
+          "mean_u_corrupted_part": 0.34968486428260803,
+          "seed": 4,
+          "seconds": 15.9
+        }
+      ]
+    },
+    "RCML_conflict": {
+      "summary": {
+        "mean_pct": 92.9,
+        "std_pct": 0.54,
+        "per_seed_pct": [
+          93.75,
+          92.25,
+          92.5,
+          93.25,
+          92.75
+        ],
+        "published_mean_pct": 94.4,
+        "published_std_pct": 0.05,
+        "gap_pct_points": -1.5
+      },
+      "runs": [
+        {
+          "acc": 0.9375,
+          "n_test": 400,
+          "mean_u_test": 0.7161749005317688,
+          "n_corrupted": 182,
+          "mean_u_clean_part": 0.7253292202949524,
+          "mean_u_corrupted_part": 0.7052099108695984,
+          "seed": 0,
+          "seconds": 15.1
+        },
+        {
+          "acc": 0.9225,
+          "n_test": 400,
+          "mean_u_test": 0.7206991314888,
+          "n_corrupted": 179,
+          "mean_u_clean_part": 0.7355226278305054,
+          "mean_u_corrupted_part": 0.7023977041244507,
+          "seed": 1,
+          "seconds": 15.0
+        },
+        {
+          "acc": 0.925,
+          "n_test": 400,
+          "mean_u_test": 0.7176728248596191,
+          "n_corrupted": 175,
+          "mean_u_clean_part": 0.7290388345718384,
+          "mean_u_corrupted_part": 0.7030593156814575,
+          "seed": 2,
+          "seconds": 15.2
+        },
+        {
+          "acc": 0.9325,
+          "n_test": 400,
+          "mean_u_test": 0.719471275806427,
+          "n_corrupted": 177,
+          "mean_u_clean_part": 0.7335436344146729,
+          "mean_u_corrupted_part": 0.7017416954040527,
+          "seed": 3,
+          "seconds": 16.4
+        },
+        {
+          "acc": 0.9275,
+          "n_test": 400,
+          "mean_u_test": 0.7179465293884277,
+          "n_corrupted": 182,
+          "mean_u_clean_part": 0.7286167144775391,
+          "mean_u_corrupted_part": 0.7051656246185303,
+          "seed": 4,
+          "seconds": 15.1
+        }
+      ]
+    }
+  }
+}

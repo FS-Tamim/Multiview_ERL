@@ -1,0 +1,2 @@
+DS8: split seed 42, train 18000, val_tune 3000
+B2-MCD     best val_tune NLL=1.9607 (trial 21, epoch 96) {'lr': 0.00047847289734653895, 'weight_decay': 9.590898620762323e-05, 'dropout': 0.1, 'hidden_layers': 2, 'width': 256} [12661s]

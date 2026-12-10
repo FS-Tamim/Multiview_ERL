@@ -1,0 +1,9 @@
+DS4: split seed 42, train 1260, val_tune 210
+TMC        best val_tune NLL=1.0849 (trial 39, epoch 200) {'lr': 0.004299367950620089, 'weight_decay': 6.853881629050772e-06, 'dropout': 0.0, 'hidden_layers': 1, 'width': 256} [761s]
+ETMC       best val_tune NLL=1.0641 (trial 43, epoch 132) {'lr': 0.002124645096343727, 'weight_decay': 9.582945208112345e-05, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256} [937s]
+RCML       best val_tune NLL=1.2499 (trial 40, epoch 186) {'lr': 0.003276518357904036, 'weight_decay': 9.26430974667425e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256, 'gamma': 0.05397889423809554} [907s]
+DBF        best val_tune NLL=1.4002 (trial 49, epoch 184) {'lr': 0.002918180281969617, 'weight_decay': 2.3967234930303685e-06, 'dropout': 0.0, 'hidden_layers': 2, 'width': 256, 'gamma': 0.10871251162562129} [1075s]
+TMUR       best val_tune NLL=0.8894 (trial 35, epoch 102) {'lr': 0.004128161037107324, 'weight_decay': 3.6351136608449967e-05, 'dropout': 0.0, 'beta': 0.0031668444190796436, 'schedule_epochs': 200} [3894s]
+B1         best val_tune NLL=0.7442 (trial 26, epoch 197) {'lr': 0.002909677615205751, 'weight_decay': 3.8686415695940786e-05, 'dropout': 0.5, 'hidden_layers': 2, 'width': 256} [583s]
+B2-Concat  best val_tune NLL=0.7483 (trial 9, epoch 149) {'lr': 0.000433648556324277, 'weight_decay': 0.00010051506084660803, 'dropout': 0.2, 'hidden_layers': 2, 'width': 128} [155s]
+B2-MCD     best val_tune NLL=0.7870 (trial 29, epoch 82) {'lr': 0.008667850771239391, 'weight_decay': 0.0007179782632646404, 'dropout': 0.1, 'hidden_layers': 2, 'width': 256} [418s]

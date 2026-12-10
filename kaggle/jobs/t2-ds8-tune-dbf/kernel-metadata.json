@@ -1,0 +1,15 @@
+{
+  "id": "shegufatasnim/t2-ds8-tune-dbf",
+  "title": "t2-ds8-tune-dbf",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "shegufatasnim/team2-tamim-bundle"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
