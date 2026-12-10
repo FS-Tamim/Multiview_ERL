@@ -1,0 +1,28 @@
+[{"stream_name":"stdout","time":8.044359528,"data":"[t2-ds8-pilot-s999-t0] step 0: phases/phase_2_pilot_ds1/run_pilot.py --dataset DS8 --device cpu --allow-unfrozen --split-seeds 999 --train-seeds 0\n"}
+,{"stream_name":"stdout","time":169.297057406,"data":"[DS8 optuna50 s999 t0] TMC        acc=0.4020 nll=2.2241 ece=0.1338 | P2_r0.3 AUROC=0.494 | P4 AUROC=0.8861734799241828\n"}
+,{"stream_name":"stdout","time":243.693883772,"data":"[DS8 optuna50 s999 t0] ETMC       acc=0.4143 nll=2.3176 ece=0.1830 | P2_r0.3 AUROC=0.530 | P4 AUROC=0.866008462983902\n"}
+,{"stream_name":"stdout","time":304.410705832,"data":"[DS8 optuna50 s999 t0] RCML       acc=0.3633 nll=2.4999 ece=0.2006 | P2_r0.3 AUROC=0.489 | P4 AUROC=0.6827306260236244\n"}
+,{"stream_name":"stdout","time":383.103282187,"data":"[DS8 optuna50 s999 t0] DBF        acc=0.3837 nll=2.6393 ece=0.2567 | P2_r0.3 AUROC=0.559 | P4 AUROC=0.8400827793919492\n"}
+,{"stream_name":"stdout","time":1275.092788269,"data":"[DS8 optuna50 s999 t0] TMUR       acc=0.4635 nll=1.9151 ece=0.0242 | P2_r0.3 AUROC=0.591 | P4 AUROC=0.8356849005563609\n"}
+,{"stream_name":"stdout","time":1747.704699924,"data":"[DS8 optuna50 s999 t0] B1         acc=0.4487 nll=1.9278 ece=0.0965 | P2_r0.3 AUROC=0.568 | P4 AUROC=0.9354761374115416\n"}
+,{"stream_name":"stdout","time":1749.655328253,"data":"[DS8 optuna50 s999 t0] B1-PV      acc=0.4543 nll=1.9247 ece=0.1003 | P2_r0.3 AUROC=0.567 | P4 AUROC=0.9351694334769388\n"}
+,{"stream_name":"stdout","time":1751.109101181,"data":"[DS8 optuna50 s999 t0] B4         acc=0.4487 nll=1.9278 ece=0.0965 | P2_r0.3 AUROC=0.556 | P4 AUROC=0.8927612248528332\n"}
+,{"stream_name":"stdout","time":1753.415412792,"data":"[DS8 optuna50 s999 t0] B5         acc=0.4487 nll=1.9278 ece=0.0965 | P2_r0.3 AUROC=0.587 | P4 AUROC=0.9301865168860963\n"}
+,{"stream_name":"stdout","time":1797.734174644,"data":"[DS8 optuna50 s999 t0] B2-Concat  acc=0.4678 nll=1.7873 ece=0.0194 | P2_r0.3 AUROC=0.569 | P4 AUROC=0.9091793420587195\n"}
+,{"stream_name":"stdout","time":2300.477147277,"data":"[DS8 optuna50 s999 t0] B2-MCD     acc=0.4517 nll=1.9799 ece=0.1519 | P2_r0.3 AUROC=0.562 | P4 AUROC=0.9261819858466358\n"}
+,{"stream_name":"stdout","time":4808.102915116,"data":"[DS8 optuna50 s999 t0] B3         acc=0.4635 nll=1.8918 ece=0.1214 | P2_r0.3 AUROC=0.569 | P4 AUROC=0.9456929566463765\n"}
+,{"stream_name":"stdout","time":6010.37954771,"data":"[DS8 defaults s999 t0] TMC        acc=0.3593 nll=3.1003 ece=0.2960 | P2_r0.3 AUROC=0.477 | P4 AUROC=0.7645741782841085\n"}
+,{"stream_name":"stdout","time":7432.345758462,"data":"[DS8 defaults s999 t0] ETMC       acc=0.4038 nll=2.9944 ece=0.3281 | P2_r0.3 AUROC=0.519 | P4 AUROC=0.8277528429441261\n"}
+,{"stream_name":"stdout","time":8175.217945897,"data":"[DS8 defaults s999 t0] RCML       acc=0.3285 nll=3.2644 ece=0.2835 | P2_r0.3 AUROC=0.488 | P4 AUROC=0.7584065737271324\n"}
+,{"stream_name":"stdout","time":10075.729315025,"data":"[DS8 defaults s999 t0] DBF        acc=0.3567 nll=3.2708 ece=0.3133 | P2_r0.3 AUROC=0.478 | P4 AUROC=0.7939074295376901\n"}
+,{"stream_name":"stdout","time":19837.741582213,"data":"[DS8 defaults s999 t0] TMUR       acc=0.4578 nll=2.3576 ece=0.1702 | P2_r0.3 AUROC=0.564 | P4 AUROC=0.8644620791547277\n"}
+,{"stream_name":"stdout","time":19837.741799022,"data":"done: /kaggle/working/experimentation/results/raw_logs/runs/DS8_UNFROZEN\n"}
+,{"stream_name":"stdout","time":19840.190766327,"data":"[t2-ds8-pilot-s999-t0] step 0 rc=0 in 19832s\n"}
+,{"stream_name":"stdout","time":19840.210312547,"data":"[t2-ds8-pilot-s999-t0] done\n"}
+,{"stream_name":"stderr","time":19843.998158867,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19843.998261222,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19844.460534512,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19844.460593097,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19845.920086726,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19847.538658409,"data":"[NbConvertApp] Writing 292464 bytes to __results__.html\n"}
+]

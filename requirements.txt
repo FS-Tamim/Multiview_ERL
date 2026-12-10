@@ -1,6 +1,8 @@
 # Core tabular & audit stack (PyTorch is pre-installed on Kaggle / Colab)
-# Pin exact versions after Phase 2 (DS1 pilot) passes.
-numpy
+# Versions recorded in every run JSON ("environment") on Kaggle CPU, 2026-12-10: Python 3.13.18, torch 2.11.0+cpu.
+# The other packages came pre-installed in the Kaggle image and their versions were not logged.
+# torch==2.11.0  (pre-installed on Kaggle; install the CPU or CUDA build that fits your machine)
+numpy==2.1.3
 scipy
 h5py
 scikit-learn

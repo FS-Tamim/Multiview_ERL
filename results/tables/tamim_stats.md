@@ -1,6 +1,6 @@
 # Tamim: statistics for DS1 / DS4 / DS8 (EXPLORATORY, UNFROZEN)
 
-Pre-registered pairs and the H3 τ threshold are not frozen by the mentor yet, so everything here is exploratory. **Incomplete: DS8 has fewer than 9 runs per method so far.**
+Pre-registered pairs and the H3 τ threshold are not frozen by the mentor yet, so everything here is exploratory. All datasets have 9 runs per method.
 
 ## Kendall τ: method ranking on P1 vs P2 (detection AUROC)
 
@@ -24,14 +24,14 @@ Pre-registered pairs and the H3 τ threshold are not frozen by the mentor yet, s
 | DS4 | optuna50 | 0.3 | 12 | 0.667 | 0.0018 | 0.797 |
 | DS4 | optuna50 | 0.5 | 12 | 0.788 | 0.00011 | 0.895 |
 | DS4 | optuna50 | mean | 12 | 0.727 | 0.0005 | 0.825 |
-| DS8 | defaults | 0.1 | 5 | 1.000 | 0.017 | 1.000 |
+| DS8 | defaults | 0.1 | 5 | 0.800 | 0.083 | 0.900 |
 | DS8 | defaults | 0.3 | 5 | 0.800 | 0.083 | 0.900 |
-| DS8 | defaults | 0.5 | 5 | 0.600 | 0.23 | 0.700 |
+| DS8 | defaults | 0.5 | 5 | 1.000 | 0.017 | 1.000 |
 | DS8 | defaults | mean | 5 | 0.800 | 0.083 | 0.900 |
-| DS8 | optuna50 | 0.1 | 12 | 0.424 | 0.063 | 0.552 |
-| DS8 | optuna50 | 0.3 | 12 | 0.273 | 0.25 | 0.357 |
-| DS8 | optuna50 | 0.5 | 12 | 0.303 | 0.2 | 0.399 |
-| DS8 | optuna50 | mean | 12 | 0.273 | 0.25 | 0.378 |
+| DS8 | optuna50 | 0.1 | 12 | 0.424 | 0.063 | 0.524 |
+| DS8 | optuna50 | 0.3 | 12 | 0.333 | 0.15 | 0.378 |
+| DS8 | optuna50 | 0.5 | 12 | 0.303 | 0.2 | 0.343 |
+| DS8 | optuna50 | mean | 12 | 0.333 | 0.15 | 0.350 |
 
 ## Friedman test (optuna50 arm, 12 methods)
 
@@ -49,6 +49,16 @@ Per dataset the blocks are the 9 split × train-seed runs (runs share test sets,
 | DS4 | clean AURC | 9 runs | 85.1 | 1.5e-13 | B3 1.8, B4 2.3, B1 2.9, B5 4.0, B1-PV 4.6, B2-MCD 6.4, B2-Concat 7.7, ETMC 8.0, DBF 9.1, TMUR 9.3, TMC 9.9, RCML 12.0 |
 | DS4 | clean accuracy | 9 runs | 86.4 | 8.3e-14 | B3 1.7, B1 3.1, B4 3.1, B5 3.1, B1-PV 5.4, TMUR 6.2, B2-MCD 6.5, B2-Concat 8.0, ETMC 9.4, TMC 9.6, DBF 10.1, RCML 11.9 |
 | DS4 | AUROC P2 | 9 runs | 83.7 | 2.8e-13 | B5 1.0, B1-PV 3.9, B3 3.9, B2-MCD 4.7, B4 5.0, B1 5.3, DBF 5.3, TMUR 7.0, B2-Concat 8.9, ETMC 10.0, TMC 11.0, RCML 12.0 |
+| DS8 | clean NLL | 9 runs | 98.5 | 3.5e-16 | B2-Concat 1.0, B3 2.3, TMUR 2.8, B1-PV 3.9, B1 6.0, B4 6.0, B5 6.0, B2-MCD 8.0, TMC 9.0, ETMC 10.0, RCML 11.0, DBF 12.0 |
+| DS8 | clean ECE | 9 runs | 94.0 | 2.8e-15 | B2-Concat 1.0, TMUR 2.0, B1 4.4, B4 4.4, B5 4.4, TMC 5.6, B1-PV 6.6, B3 7.6, B2-MCD 9.2, ETMC 9.8, RCML 11.0, DBF 12.0 |
+| DS8 | clean AURC | 9 runs | 97.6 | 5.3e-16 | B2-Concat 1.0, B3 2.0, B1-PV 3.4, B1 4.2, B2-MCD 4.3, B5 6.0, B4 7.0, ETMC 8.4, TMUR 8.6, TMC 10.0, DBF 11.0, RCML 12.0 |
+| DS8 | clean accuracy | 9 runs | 92.1 | 6.3e-15 | B2-Concat 1.4, B3 2.2, TMUR 3.1, B1-PV 4.0, B2-MCD 5.6, B1 6.6, B4 6.6, B5 6.6, ETMC 9.0, TMC 10.1, DBF 11.0, RCML 11.9 |
+| DS8 | AUROC P2 | 9 runs | 92.9 | 4.5e-15 | TMUR 1.3, B5 2.3, DBF 3.3, B2-Concat 4.3, B3 4.6, B1 6.0, B1-PV 6.1, B2-MCD 8.0, B4 9.0, ETMC 10.0, TMC 11.0, RCML 12.0 |
+| DS1+DS4+DS8 | clean NLL | 3 datasets | 12.4 | 0.34 | B3 3.0, B2-Concat 4.7, TMUR 4.7, B1-PV 5.3, B1 6.3, B4 6.3, B5 6.3, ETMC 6.7, TMC 7.0, B2-MCD 7.3, RCML 8.7, DBF 11.7 |
+| DS1+DS4+DS8 | clean ECE | 3 datasets | 22.2 | 0.023 | B2-Concat 2.0, TMUR 2.3, TMC 4.3, ETMC 4.7, B1 6.3, B4 6.3, B5 6.3, B1-PV 6.7, B2-MCD 8.7, RCML 9.0, B3 9.3, DBF 12.0 |
+| DS1+DS4+DS8 | clean AURC | 3 datasets | 14.4 | 0.21 | B3 2.3, B2-MCD 4.0, B1-PV 4.3, B1 5.3, ETMC 5.7, B5 6.0, B2-Concat 6.7, B4 7.0, DBF 7.7, TMC 9.3, TMUR 9.7, RCML 10.0 |
+| DS1+DS4+DS8 | clean accuracy | 3 datasets | 14.0 | 0.23 | B3 2.3, TMUR 3.5, B2-MCD 5.0, B1-PV 5.2, ETMC 6.5, B1 6.7, B4 6.7, B5 6.7, B2-Concat 7.0, TMC 8.3, DBF 10.0, RCML 10.2 |
+| DS1+DS4+DS8 | AUROC P2 | 3 datasets | 22.5 | 0.021 | B5 3.0, B3 3.3, DBF 3.7, B1-PV 4.0, B1 5.0, TMUR 5.3, B2-MCD 5.7, B2-Concat 7.7, B4 9.0, ETMC 9.7, TMC 10.0, RCML 11.7 |
 
 ## Paired bootstrap, 1,000 resamples (optuna50 arm): evidential method − B1
 
@@ -96,26 +106,26 @@ Difference of the mean over the 9 runs; 95 % percentile CI from resampling test 
 | DS4 | TMUR − B1 | ECE | -0.0798 | -0.0812 | -0.0558 |
 | DS4 | TMUR − B1 | accuracy | -0.0262 | -0.0386 | -0.0145 |
 | DS4 | TMUR − B1 | AUROC P2 30% | -0.0163 | -0.0365 | +0.0043 |
-| DS8 | TMC − B1 | NLL | +0.2758 | +0.2590 | +0.2920 |
-| DS8 | TMC − B1 | ECE | +0.0439 | +0.0331 | +0.0525 |
-| DS8 | TMC − B1 | accuracy | -0.0442 | -0.0543 | -0.0347 |
-| DS8 | TMC − B1 | AUROC P2 30% | -0.0491 | -0.0635 | -0.0354 |
-| DS8 | ETMC − B1 | NLL | +0.3819 | +0.3636 | +0.3987 |
-| DS8 | ETMC − B1 | ECE | +0.0721 | +0.0613 | +0.0820 |
-| DS8 | ETMC − B1 | accuracy | -0.0373 | -0.0477 | -0.0272 |
-| DS8 | ETMC − B1 | AUROC P2 30% | -0.0402 | -0.0542 | -0.0272 |
-| DS8 | RCML − B1 | NLL | +0.5580 | +0.5381 | +0.5778 |
-| DS8 | RCML − B1 | ECE | +0.0979 | +0.0859 | +0.1075 |
-| DS8 | RCML − B1 | accuracy | -0.0875 | -0.0983 | -0.0770 |
-| DS8 | RCML − B1 | AUROC P2 30% | -0.0723 | -0.0908 | -0.0549 |
-| DS8 | DBF − B1 | NLL | +0.6820 | +0.6618 | +0.7015 |
-| DS8 | DBF − B1 | ECE | +0.1769 | +0.1649 | +0.1866 |
-| DS8 | DBF − B1 | accuracy | -0.0503 | -0.0612 | -0.0403 |
-| DS8 | DBF − B1 | AUROC P2 30% | +0.0224 | +0.0062 | +0.0374 |
-| DS8 | TMUR − B1 | NLL | -0.0182 | -0.0405 | +0.0038 |
-| DS8 | TMUR − B1 | ECE | -0.0683 | -0.0777 | -0.0517 |
-| DS8 | TMUR − B1 | accuracy | +0.0138 | +0.0032 | +0.0248 |
-| DS8 | TMUR − B1 | AUROC P2 30% | +0.0188 | +0.0027 | +0.0352 |
+| DS8 | TMC − B1 | NLL | +0.2854 | +0.2789 | +0.2912 |
+| DS8 | TMC − B1 | ECE | +0.0105 | +0.0067 | +0.0137 |
+| DS8 | TMC − B1 | accuracy | -0.0611 | -0.0648 | -0.0576 |
+| DS8 | TMC − B1 | AUROC P2 30% | -0.0593 | -0.0639 | -0.0547 |
+| DS8 | ETMC − B1 | NLL | +0.3747 | +0.3680 | +0.3809 |
+| DS8 | ETMC − B1 | ECE | +0.0716 | +0.0676 | +0.0745 |
+| DS8 | ETMC − B1 | accuracy | -0.0358 | -0.0392 | -0.0319 |
+| DS8 | ETMC − B1 | AUROC P2 30% | -0.0434 | -0.0481 | -0.0386 |
+| DS8 | RCML − B1 | NLL | +0.5534 | +0.5465 | +0.5605 |
+| DS8 | RCML − B1 | ECE | +0.0915 | +0.0873 | +0.0944 |
+| DS8 | RCML − B1 | accuracy | -0.0893 | -0.0930 | -0.0857 |
+| DS8 | RCML − B1 | AUROC P2 30% | -0.0784 | -0.0843 | -0.0724 |
+| DS8 | DBF − B1 | NLL | +0.6947 | +0.6880 | +0.7015 |
+| DS8 | DBF − B1 | ECE | +0.1542 | +0.1500 | +0.1572 |
+| DS8 | DBF − B1 | accuracy | -0.0677 | -0.0712 | -0.0641 |
+| DS8 | DBF − B1 | AUROC P2 30% | +0.0103 | +0.0048 | +0.0158 |
+| DS8 | TMUR − B1 | NLL | -0.0285 | -0.0366 | -0.0205 |
+| DS8 | TMUR − B1 | ECE | -0.0702 | -0.0718 | -0.0627 |
+| DS8 | TMUR − B1 | accuracy | +0.0107 | +0.0068 | +0.0147 |
+| DS8 | TMUR − B1 | AUROC P2 30% | +0.0196 | +0.0143 | +0.0248 |
 
 ## Holm-corrected Wilcoxon
 
